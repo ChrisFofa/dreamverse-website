@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Dreamverse Events and Conferences mark — zebra</title>
+  <!-- silhouette: shoulder, neck, head, full rounded muzzle -->
+  <path d="M 56 232 C 58 192 70 156 96 124 L 112 100 L 118 68 L 136 56 C 150 46 168 46 182 54 C 196 62 206 78 210 96 C 213 108 212 122 208 134 C 212 142 214 150 212 158 C 210 168 202 172 194 170 C 188 168 184 164 182 158 C 180 152 180 146 184 142 L 168 190 L 150 232 Z" fill="#1b2024"/>
+  <!-- ears: upright, wide base, slightly apart -->
+  <path d="M 126 62 L 116 18 C 114 10 122 4 129 9 L 146 38 Z" fill="#1b2024"/>
+  <path d="M 150 58 L 152 12 C 152 6 160 3 164 9 L 174 36 Z" fill="#1b2024"/>
+  <!-- mane: bristly tufts along the top of the neck -->
+  <path d="M 112 100 L 100 84 L 110 92 L 104 74 L 116 84 L 112 66 L 124 76 L 124 60 L 136 68 L 136 56 L 112 100 Z" fill="#1b2024"/>
+  <!-- neck stripes -->
+  <path d="M 84 208 C 104 194 136 188 158 192 L 162 208 C 138 204 108 210 90 224 Z" fill="#ffefd3"/>
+  <path d="M 84 180 C 106 162 136 156 158 160 L 162 176 C 138 172 108 178 90 194 Z" fill="#ffefd3"/>
+  <path d="M 90 154 C 110 138 138 132 158 138 L 160 152 C 138 148 112 154 96 166 Z" fill="#ffefd3"/>
+  <path d="M 100 130 C 116 118 136 112 154 118 L 156 130 C 138 126 116 132 104 142 Z" fill="#ffefd3"/>
+  <!-- forehead blaze -->
+  <path d="M 170 62 C 170 62 190 78 196 96 C 184 88 174 78 170 62 Z" fill="#ffefd3"/>
+  <!-- muzzle tip: cream ring inside the nose end -->
+  <ellipse cx="201" cy="156" rx="9" ry="7" fill="#ffefd3"/>
+  <ellipse cx="201" cy="156" rx="4" ry="3" fill="#1b2024"/>
+  <!-- eye -->
+  <circle cx="170" cy="100" r="8" fill="#ffefd3"/>
+  <circle cx="170" cy="100" r="4.5" fill="#1b2024"/>
+  <circle cx="172" cy="98" r="1.8" fill="#ffefd3"/>
+</svg>
