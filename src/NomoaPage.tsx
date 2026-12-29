@@ -1,5 +1,6 @@
 import { nomoaEmail, whatsappLink } from './contact';
 import { MessageForm } from './MessageForm';
+import { withBase } from './paths';
 import { SiteFrame } from './SiteFrame';
 import { Art, Band, Hero, type ArtName } from './ui';
 
@@ -84,7 +85,7 @@ const experiences = [
 export function NomoaPage() {
   return (
     <SiteFrame theme="nomoa">
-      <Hero
+      <Hero logo={withBase('/marks/nomoa.webp')}
         title="Nomoa"
         art="photo-giraffes-botswana"
         alt="Giraffes crossing a green plain in Botswana under tall evening clouds"

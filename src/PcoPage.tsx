@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { emailLink } from './contact';
 import { MessageForm } from './MessageForm';
+import { withBase } from './paths';
 import { SiteFrame } from './SiteFrame';
 import { Art, Band, Hero } from './ui';
 
@@ -58,7 +59,7 @@ export function PcoPage() {
 
   return (
     <SiteFrame theme="pco">
-      <Hero
+      <Hero logo={withBase('/marks/pco.webp')}
         title="PCO"
         art="photo-podium-speaker"
         alt="A man in a dark suit and tie standing at a podium"

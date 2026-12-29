@@ -64,6 +64,8 @@ export function Reveal({ art, children }: { art: ReactNode; children: ReactNode 
 }
 
 type HeroProps = {
+  /** Venture logo shown beside the heading. */
+  logo?: string;
   title: ReactNode;
   children: ReactNode;
   art: ArtName;
@@ -72,11 +74,14 @@ type HeroProps = {
 };
 
 /** Page opening: words on plain paper, then one landscape running edge to edge below them. */
-export function Hero({ title, children, art, alt, size = 'tall' }: HeroProps) {
+export function Hero({ title, logo, children, art, alt, size = 'tall' }: HeroProps) {
   return (
     <section className={`hero hero-${size}`}>
       <div className="wrap hero-copy">
-        <h1>{title}</h1>
+        <h1 className={logo && 'hero-title-logo'}>
+          {logo && <img src={logo} alt="" width="120" height="120" />}
+          <span>{title}</span>
+        </h1>
         <div className="hero-side">{children}</div>
       </div>
       <Art name={art} alt={alt} sizes="100vw" priority className={`horizon horizon-${art}`} />

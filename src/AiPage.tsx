@@ -36,7 +36,7 @@ const audiences: { name: string; path: string; art: ArtName; photo: ArtName; alt
 export function AiPage() {
   return (
     <SiteFrame theme="ai">
-      <Hero
+      <Hero logo={withBase('/marks/ai-draft.svg')}
         title="AI Solutions"
         art="ai-workshop"
         alt="Illustration of a presenter explaining AI on a large screen to a team with laptops around a boardroom table"
