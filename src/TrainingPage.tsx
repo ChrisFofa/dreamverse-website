@@ -63,7 +63,7 @@ export const trainings: Training[] = [
       ['Simple automation', 'Handing over the repetitive steps while a person stays in charge.'],
     ],
     photos: [
-      { name: 'photo-team-laptops', alt: 'Colleagues with laptops talking around a meeting table' },
+      { name: 'photo-team-pair', alt: 'A woman and a man discussing work at a meeting table' },
       { name: 'photo-team-screen', alt: 'A small team working at a whiteboard and screen in a bright meeting room' },
     ],
     steps: [
@@ -91,7 +91,7 @@ export const trainings: Training[] = [
     ],
     photos: [
       { name: 'photo-learner-headphones', alt: 'A woman wearing headphones and learning on her laptop at home' },
-      { name: 'photo-learner-cafe', alt: 'A man working on a laptop at a long wooden table by a window' },
+      { name: 'photo-developer', alt: 'A man writing code on his laptop at a bright desk' },
     ],
     steps: [
       ['Tell us where you are', 'Complete beginner is a fine answer.'],

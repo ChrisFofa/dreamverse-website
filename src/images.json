@@ -150,16 +150,6 @@
       1280
     ]
   },
-  "photo-learner-cafe": {
-    "width": 2000,
-    "height": 1333,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536
-    ]
-  },
   "photo-learner-desk": {
     "width": 2000,
     "height": 1125,
@@ -260,16 +250,6 @@
       1536
     ]
   },
-  "photo-team-laptops": {
-    "width": 2000,
-    "height": 1333,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536
-    ]
-  },
   "photo-team-meeting": {
     "width": 2000,
     "height": 1333,
@@ -354,17 +334,6 @@
       2000
     ]
   },
-  "photo-robot-arm": {
-    "width": 2400,
-    "height": 1350,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536,
-      2000
-    ]
-  },
   "photo-desert-suite": {
     "width": 2400,
     "height": 1600,
@@ -416,9 +385,9 @@
       1536
     ]
   },
-  "tint-learner-headphones": {
+  "tint-robot-car": {
     "width": 2000,
-    "height": 1125,
+    "height": 1333,
     "widths": [
       480,
       800,
@@ -426,9 +395,103 @@
       1536
     ]
   },
-  "tint-robot-car": {
-    "width": 2000,
-    "height": 1333,
+  "photo-tech-engineer": {
+    "width": 2400,
+    "height": 1602,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536,
+      2000
+    ]
+  },
+  "photo-office-phone": {
+    "width": 2400,
+    "height": 1597,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536,
+      2000
+    ]
+  },
+  "photo-business-delegates": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-office-talk": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536,
+      2000
+    ]
+  },
+  "photo-stage-speaker": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536,
+      2000
+    ]
+  },
+  "photo-partners": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-team-pair": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-learner-smile": {
+    "width": 2400,
+    "height": 1599,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-developer": {
+    "width": 2400,
+    "height": 1596,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "tint-learner-smile": {
+    "width": 2400,
+    "height": 1599,
     "widths": [
       480,
       800,

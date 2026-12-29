@@ -26,9 +26,9 @@ const audiences: { name: string; path: string; art: ArtName; photo: ArtName; alt
   {
     name: 'Individuals',
     path: '/ai/individuals',
-    art: 'tint-learner-headphones',
-    photo: 'photo-learner-headphones',
-    alt: 'A woman wearing headphones and learning on her laptop at home',
+    art: 'tint-learner-smile',
+    photo: 'photo-learner-smile',
+    alt: 'A smiling man working on his laptop at a white desk',
     text: 'For anyone curious, changing career or catching up. Start from where you are, at your own pace.',
   },
 ];
@@ -38,8 +38,8 @@ export function AiPage() {
     <SiteFrame theme="ai">
       <Hero
         title="AI Solutions"
-        art="photo-robot-arm"
-        alt="A white robotic arm on a workbench in a bright, modern lab"
+        art="photo-tech-engineer"
+        alt="An engineer working on her laptop beside glass-fronted server racks"
       >
         <p>
           AI, coding and robotics training for schools, teams and individuals in Zimbabwe. No age is too old to start.

@@ -46,7 +46,7 @@ Full-size originals are in `artwork/` and are not published. `npm run images` tu
 
 The Nomoa page uses photographs carried over from nomoaafrica.com. Sources and licence are listed in `artwork/nomoa-photos/CREDITS.md`. The AI training and kit pages use photos listed in `artwork/ai-photos/CREDITS.md`. All other pages use photos listed in `artwork/site-photos/CREDITS.md`. The earlier sepia illustrations are retired; do not bring them back.
 
-Choose photos that look modern, professional and well equipped. Avoid sepia tones, acacia silhouettes and dusty scenes. On the AI page, green-tinted photos (`duotone` in the image script) turn to full colour on hover (`Reveal` in `src/ui.tsx`); on touch screens they change as they scroll into view.
+Choose photos that look modern, professional and well equipped. Feature Black professionals, learners and guests prominently, with a balance of men and women. Avoid sepia tones, acacia silhouettes and dusty scenes. On the AI page, green-tinted photos (`duotone` in the image script) turn to full colour on hover (`Reveal` in `src/ui.tsx`); on touch screens they change as they scroll into view.
 
 ## Kit catalogue
 

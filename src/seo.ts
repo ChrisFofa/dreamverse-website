@@ -18,7 +18,7 @@ export type PageMeta = {
 
 const cityAlt = 'City office towers lit up at dusk, with light trails from passing cars';
 
-const aiAlt = 'A white robotic arm on a workbench in a bright, modern lab';
+const aiAlt = 'An engineer working on her laptop beside glass-fronted server racks';
 
 export const pages: PageMeta[] = [
   {
@@ -42,7 +42,7 @@ export const pages: PageMeta[] = [
     description:
       'Professional conference organising from Harare: programme, registration, venues, sponsors and production for associations and institutions.',
     image: 'events',
-    imageAlt: 'A speaker presenting to a full audience in a modern, blue-lit event space',
+    imageAlt: 'A man speaking to an audience from a stage lit in blue',
   },
   {
     path: '/nomoa',

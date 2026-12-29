@@ -15,7 +15,7 @@ export const ventures: Venture[] = [
     path: withBase('/events'),
     summary: 'Conference organising for associations, institutions and companies.',
     status: 'Taking briefs for 2027',
-    cover: 'photo-keynote',
+    cover: 'photo-stage-speaker',
   },
   {
     name: 'Nomoa',
@@ -29,6 +29,6 @@ export const ventures: Venture[] = [
     path: withBase('/ai'),
     summary: 'AI, coding and robotics training for schools, teams and individuals.',
     status: 'Coming soon',
-    cover: 'photo-robot-arm',
+    cover: 'photo-tech-engineer',
   },
 ];

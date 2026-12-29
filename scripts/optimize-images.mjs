@@ -24,7 +24,6 @@ const images = {
   'photo-coding-tablet': { src: 'ai-photos/coding-tablet.jpg' },
   'photo-computer-lab': { src: 'ai-photos/computer-lab.jpg' },
   'photo-esp32': { src: 'ai-photos/esp32.jpg' },
-  'photo-learner-cafe': { src: 'ai-photos/learner-cafe.jpg' },
   'photo-learner-desk': { src: 'ai-photos/learner-desk.jpg' },
   'photo-learner-headphones': { src: 'ai-photos/learner-headphones.jpg' },
   'photo-microbit': { src: 'ai-photos/microbit.png' },
@@ -35,7 +34,6 @@ const images = {
   'photo-robot-blocks': { src: 'ai-photos/robot-blocks.jpg' },
   'photo-robot-car': { src: 'ai-photos/robot-car.jpg' },
   'photo-team-boardroom': { src: 'ai-photos/team-boardroom.jpg' },
-  'photo-team-laptops': { src: 'ai-photos/team-laptops.jpg' },
   'photo-team-meeting': { src: 'ai-photos/team-meeting.jpg' },
   'photo-team-screen': { src: 'ai-photos/team-screen.jpg' },
   'photo-ultrasonic': { src: 'ai-photos/ultrasonic.jpg' },
@@ -44,7 +42,15 @@ const images = {
   'photo-office-lounge': { src: 'site-photos/office-lounge.jpg', hero: true },
   'photo-reception': { src: 'site-photos/reception.jpg', hero: true },
   'photo-keynote': { src: 'site-photos/keynote.jpg', hero: true },
-  'photo-robot-arm': { src: 'site-photos/robot-arm.jpg', hero: true },
+  'photo-tech-engineer': { src: 'site-photos/tech-engineer.jpg', hero: true },
+  'photo-office-talk': { src: 'site-photos/office-talk.jpg', hero: true },
+  'photo-stage-speaker': { src: 'site-photos/stage-speaker.jpg', hero: true },
+  'photo-partners': { src: 'site-photos/partners.jpg' },
+  'photo-team-pair': { src: 'site-photos/team-pair.jpg' },
+  'photo-learner-smile': { src: 'site-photos/learner-smile.jpg' },
+  'photo-developer': { src: 'site-photos/developer.jpg' },
+  'photo-office-phone': { src: 'site-photos/office-phone.jpg', hero: true },
+  'photo-business-delegates': { src: 'site-photos/business-delegates.jpg' },
   'photo-desert-suite': { src: 'site-photos/desert-suite.jpg', hero: true },
   'photo-colleagues': { src: 'site-photos/colleagues.jpg' },
   'photo-delegates': { src: 'site-photos/delegates.jpg' },
@@ -52,16 +58,16 @@ const images = {
   // Green-tinted versions that turn to full colour on hover.
   'tint-coding-tablet': { src: 'ai-photos/coding-tablet.jpg', duotone: true },
   'tint-team-meeting': { src: 'ai-photos/team-meeting.jpg', duotone: true },
-  'tint-learner-headphones': { src: 'ai-photos/learner-headphones.jpg', duotone: true },
+  'tint-learner-smile': { src: 'site-photos/learner-smile.jpg', duotone: true },
   'tint-robot-car': { src: 'ai-photos/robot-car.jpg', duotone: true },
 };
 
 // 1200x630 link previews. JPEG, because WhatsApp and LinkedIn handle it reliably.
 const previews = {
   home: 'photo-city-dusk',
-  events: 'photo-keynote',
+  events: 'photo-stage-speaker',
   nomoa: 'photo-desert-suite',
-  ai: 'photo-robot-arm',
+  ai: 'photo-tech-engineer',
 };
 
 const DARK = [24, 52, 28];
