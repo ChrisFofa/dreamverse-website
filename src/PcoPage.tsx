@@ -59,7 +59,7 @@ export function PcoPage() {
   return (
     <SiteFrame theme="pco">
       <Hero
-        title="Events & Conferences"
+        title="PCO"
         art="photo-podium-speaker"
         alt="A man in a dark suit and tie standing at a podium"
       >

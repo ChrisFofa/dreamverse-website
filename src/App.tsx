@@ -134,7 +134,7 @@ function Divisions() {
               <a href={venture.path}>
                 <Art name={venture.cover} alt="" sizes="(max-width: 780px) 100vw, 380px" />
                 <span className="venture-list-text">
-                  <strong>{venture.name}</strong>
+                  <strong><img className="venture-logo" src={venture.logo} alt="" width="64" height="64" />{venture.name}</strong>
                   <span>{venture.summary}</span>
                   <span className="status">{venture.status}</span>
                 </span>

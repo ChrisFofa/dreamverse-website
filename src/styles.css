@@ -134,6 +134,8 @@ h2 + .table { margin-top: 32px; }
 .venture-list img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .venture-list-text > * { display: block; }
 .venture-list strong { font: 400 clamp(27px, 3vw, 38px)/1.15 var(--display); }
+.venture-list-text strong { display: flex; align-items: center; gap: 16px; }
+.venture-list .venture-logo { flex: none; width: clamp(48px, 5vw, 64px); height: clamp(48px, 5vw, 64px); aspect-ratio: 1; object-fit: contain; }
 .venture-list a:hover strong { text-decoration: underline; text-decoration-thickness: 2px; }
 .venture-list-text span { margin-top: 8px; color: var(--body); }
 .venture-list-text .status { font-weight: 650; color: var(--accent-text); }
