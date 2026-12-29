@@ -220,5 +220,126 @@
       1200,
       1428
     ]
+  },
+  "photo-giraffes-botswana": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536,
+      2000
+    ]
+  },
+  "photo-victoria-falls": {
+    "width": 2000,
+    "height": 1331,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-okavango-delta": {
+    "width": 2000,
+    "height": 1244,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-namib-coast": {
+    "width": 2000,
+    "height": 1325,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-lioness-zambia": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-wild-coast": {
+    "width": 2000,
+    "height": 1123,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-kilimanjaro": {
+    "width": 2000,
+    "height": 1330,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-le-morne-mauritius": {
+    "width": 2000,
+    "height": 1335,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-game-drive": {
+    "width": 2000,
+    "height": 1123,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-balloons": {
+    "width": 2000,
+    "height": 1195,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-canoe": {
+    "width": 2000,
+    "height": 2667,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-river-lodge": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
   }
 }

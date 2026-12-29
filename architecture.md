@@ -42,6 +42,8 @@ Type is DM Serif Display for headings and Inter for everything else, both served
 
 Full-size originals are in `artwork/` and are not published. `npm run images` turns them into small AVIF and WebP files in `public/img`, link previews in `public/og`, and the site icons. Run it after adding or changing a picture.
 
+The Nomoa page uses photographs carried over from nomoaafrica.com. Sources and licence are listed in `artwork/nomoa-photos/CREDITS.md`. The other pages use the brand illustrations.
+
 ## Open question
 
 What specific, provable value does Dreamverse provide that would make someone choose it rather than contact a venture directly? Leave this unanswered until there is evidence.

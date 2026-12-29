@@ -7,33 +7,58 @@ import { Art, Band, Hero, type ArtName } from './ui';
 const featured: { name: string; art: ArtName; alt: string; text: string; places: string }[] = [
   {
     name: 'Zimbabwe',
-    art: 'nomoa-falls',
-    alt: 'Illustration of Victoria Falls with two people looking out from the cliff',
+    art: 'photo-victoria-falls',
+    alt: 'Victoria Falls dropping into the gorge at sunset, with spray rising',
     text: 'Feel the spray from the rainforest path at Victoria Falls, hike the misty Eastern Highlands, and look for rhino among the granite hills and rock paintings of Matobo.',
     places: 'Victoria Falls, Eastern Highlands, Matobo, Ramsar wetlands',
   },
   {
     name: 'Botswana',
-    art: 'nomoa-mokoro',
-    alt: 'Illustration of a guide poling a mokoro through the reeds at sunset',
+    art: 'photo-okavango-delta',
+    alt: 'A river looping through the green plains of the Okavango Delta, seen from the air',
     text: 'Cross the Okavango by mokoro, watch elephant herds from the Chobe River, and sleep out under the stars.',
     places: 'Okavango Delta, Chobe',
   },
   {
     name: 'Namibia',
-    art: 'nomoa-drive',
-    alt: 'Illustration of a safari vehicle overlooking giraffes in the mist',
+    art: 'photo-namib-coast',
+    alt: 'Orange sand dunes running down to the blue Atlantic in Namibia',
     text: 'Track desert elephants in Damaraland, see the engravings at Twyfelfontein, and walk the windswept Skeleton Coast.',
     places: 'Damaraland, Zambezi Region, Skeleton Coast',
   },
 ];
 
-const elsewhere = [
-  ['Zambia', 'Livingstone, South Luangwa, Bangweulu Wetlands'],
-  ['South Africa', 'Cape Town, Wild Coast, iSimangaliso'],
-  ['Tanzania', 'Serengeti, Kilimanjaro, Kilombero wetlands'],
-  ['Mauritius', 'Lagoons, reefs and green hills'],
-  ['Rodrigues', 'Coral restoration and slow island life'],
+const elsewhere: { name: string; art: ArtName; alt: string; places: string }[] = [
+  {
+    name: 'Zambia',
+    art: 'photo-lioness-zambia',
+    alt: 'A young lioness lying in green grass',
+    places: 'Livingstone, South Luangwa, Bangweulu Wetlands',
+  },
+  {
+    name: 'South Africa',
+    art: 'photo-wild-coast',
+    alt: 'Hikers walking in single file above the surf on the Wild Coast',
+    places: 'Cape Town, Wild Coast, iSimangaliso',
+  },
+  {
+    name: 'Tanzania',
+    art: 'photo-kilimanjaro',
+    alt: 'Trekkers with backpacks climbing a rocky mountain slope',
+    places: 'Serengeti, Kilimanjaro, Kilombero wetlands',
+  },
+  {
+    name: 'Mauritius and Rodrigues',
+    art: 'photo-le-morne-mauritius',
+    alt: 'Le Morne mountain rising behind a turquoise lagoon in Mauritius',
+    places: 'Lagoons, reefs, green hills and slow island life',
+  },
+];
+
+const activityPhotos: { art: ArtName; alt: string }[] = [
+  { art: 'photo-game-drive', alt: 'An open safari vehicle crossing dry red plains' },
+  { art: 'photo-balloons', alt: 'Three hot air balloons drifting over a river at sunrise' },
+  { art: 'photo-canoe', alt: 'Two people paddling a canoe at dusk' },
 ];
 
 const trips = [
@@ -61,8 +86,8 @@ export function NomoaPage() {
     <SiteFrame theme="nomoa">
       <Hero
         title="Nomoa"
-        art="nomoa-elephants"
-        alt="Illustration of an elephant family at a watering hole beneath a golden sun and an acacia tree"
+        art="photo-giraffes-botswana"
+        alt="Giraffes crossing a green plain in Botswana under tall evening clouds"
       >
         <p>
           Travel across Africa that is good for the people who live there and the places you came to see. Planned from Harare.
@@ -101,11 +126,16 @@ export function NomoaPage() {
             </article>
           ))}
         </div>
-        <dl className="rows rows-wide">
-          {elsewhere.map(([country, places]) => (
-            <div key={country}><dt>{country}</dt><dd>{places}</dd></div>
+        <div className="places-more">
+          {elsewhere.map((place) => (
+            <article key={place.name}>
+              <Art name={place.art} alt={place.alt} sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 280px" />
+              <h3>{place.name}</h3>
+              <p>{place.places}</p>
+            </article>
           ))}
-        </dl>
+        </div>
+        <p className="small photo-note">Photographs from Unsplash.</p>
       </Band>
 
       <Band id="trips">
@@ -136,13 +166,18 @@ export function NomoaPage() {
             ))}
           </dl>
         </div>
+        <div className="photo-strip">
+          {activityPhotos.map((photo) => (
+            <Art key={photo.art} name={photo.art} alt={photo.alt} sizes="(max-width: 560px) 100vw, 390px" />
+          ))}
+        </div>
       </Band>
 
       <Band>
         <div className="split split-art">
           <Art
-            name="nomoa-baobabs"
-            alt="Illustration of two baobab trees at dusk with a golden sun between them"
+            name="photo-river-lodge"
+            alt="A wooden lodge deck with a fire pit beside a quiet river"
             sizes="(max-width: 780px) 100vw, 560px"
           />
           <div className="prose lead">

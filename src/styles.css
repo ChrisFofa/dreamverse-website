@@ -69,7 +69,7 @@ main:focus { outline: none; }
 .horizon img { width: 100%; height: clamp(220px, 50vw, 860px); object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 12%); mask-image: linear-gradient(transparent, #000 12%); }
 .hero-short .horizon img { height: clamp(190px, 28vw, 400px); }
 .horizon-events-stage img { object-position: 50% 10%; }
-.horizon-nomoa-elephants img { object-position: 50% 45%; }
+.horizon-photo-giraffes-botswana img { object-position: 50% 85%; -webkit-mask-image: none; mask-image: none; }
 .horizon-ai-classroom img { object-position: 50% 78%; }
 
 /* ── Full-width bands ───────────────────────────────────── */
@@ -142,6 +142,13 @@ h2 + .table { margin-top: 32px; }
 .places h3 { font: 400 clamp(27px, 3vw, 38px)/1.15 var(--display); }
 .places p { margin-top: 12px; color: var(--body); }
 .places p.muted { color: var(--muted); }
+.places-more { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; margin-top: clamp(44px, 6vw, 72px); }
+.places-more img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.places-more h3 { margin-top: 14px; }
+.places-more p { margin-top: 4px; color: var(--body); }
+.photo-note { margin-top: 32px; }
+.photo-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(36px, 5vw, 60px); }
+.photo-strip img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .audiences { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(20px, 3vw, 40px); margin-top: 36px; }
 .audiences img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 80%; }
 .audiences h3 { margin-top: 18px; }
@@ -181,6 +188,7 @@ h2 + .table { margin-top: 32px; }
 /* ── Smaller screens ────────────────────────────────────── */
 @media (max-width: 900px) {
   .facts { grid-template-columns: 1fr; }
+  .places-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 780px) {
@@ -203,7 +211,7 @@ h2 + .table { margin-top: 32px; }
   .audiences { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
-  .form-row, .checks { grid-template-columns: 1fr; }
+  .form-row, .checks, .places-more, .photo-strip { grid-template-columns: 1fr; }
   .rows > div { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; gap: 22px; }
   .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

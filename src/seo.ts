@@ -46,7 +46,7 @@ export const pages: PageMeta[] = [
     description:
       'Safaris, river journeys and community-led travel in Zimbabwe, Botswana, Namibia, Zambia and beyond, planned from Harare.',
     image: 'nomoa',
-    imageAlt: 'Illustration of an elephant family at a watering hole under a golden sun',
+    imageAlt: 'Giraffes crossing a green plain in Botswana under tall evening clouds',
   },
   {
     path: '/ai',

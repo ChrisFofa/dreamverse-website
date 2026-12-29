@@ -27,6 +27,18 @@ const images = {
   'nomoa-falls': { src: 'nomoa/03-victoria-falls.webp' },
   'nomoa-mokoro': { src: 'nomoa/04-mokoro-okavango.webp' },
   'nomoa-baobabs': { src: 'nomoa/05-baobabs-dusk.webp' },
+  'photo-giraffes-botswana': { src: 'nomoa-photos/giraffes-botswana.jpg', hero: true },
+  'photo-victoria-falls': { src: 'nomoa-photos/victoria-falls.jpg' },
+  'photo-okavango-delta': { src: 'nomoa-photos/okavango-delta.jpg' },
+  'photo-namib-coast': { src: 'nomoa-photos/namib-coast.jpg' },
+  'photo-lioness-zambia': { src: 'nomoa-photos/lioness-zambia.jpg' },
+  'photo-wild-coast': { src: 'nomoa-photos/wild-coast.jpg' },
+  'photo-kilimanjaro': { src: 'nomoa-photos/kilimanjaro.jpg' },
+  'photo-le-morne-mauritius': { src: 'nomoa-photos/le-morne-mauritius.jpg' },
+  'photo-game-drive': { src: 'nomoa-photos/game-drive.jpg' },
+  'photo-balloons': { src: 'nomoa-photos/balloons.jpg' },
+  'photo-canoe': { src: 'nomoa-photos/canoe.jpg' },
+  'photo-river-lodge': { src: 'nomoa-photos/river-lodge.jpg' },
   'ai-classroom': { src: 'ai/01-schools-coding-club.jpg' },
   'ai-robotics': { src: 'ai/02-robotics-final.jpg' },
   'ai-workshop': { src: 'ai/03-corporate-workshop.jpg' },
@@ -38,7 +50,7 @@ const images = {
 const previews = {
   home: 'home-horizon',
   events: 'events-stage',
-  nomoa: 'nomoa-elephants',
+  nomoa: 'photo-giraffes-botswana',
   ai: 'ai-classroom',
 };
 
@@ -59,7 +71,7 @@ const manifest = only.length ? JSON.parse(await readFile('src/images.json', 'utf
 for (const [name, spec] of Object.entries(images)) {
   if (only.length && !only.includes(name)) continue;
   const { image, width, height } = await open(spec);
-  const widths = [...new Set(WIDTHS.map((w) => Math.min(w, width)))];
+  const widths = [...new Set((spec.hero ? [...WIDTHS, 2000] : WIDTHS).map((w) => Math.min(w, width)))];
   for (const w of widths) {
     const resized = image.clone().resize({ width: w });
     await resized.clone().avif({ quality: 48, effort: 5 }).toFile(`public/img/${name}-${w}.avif`);
@@ -72,7 +84,7 @@ await writeFile('src/images.json', `${JSON.stringify(manifest, null, 2)}\n`);
 const emblem = 'artwork/dreamverse/hoopoe-emblem.png';
 for (const [name, source] of Object.entries(previews)) {
   const { image } = await open(images[source]);
-  const art = await image.resize(1200, 630, { fit: 'cover', position: name === 'ai' ? 'bottom' : 'centre' }).toBuffer();
+  const art = await image.resize(1200, 630, { fit: 'cover', position: name === 'ai' || name === 'nomoa' ? 'bottom' : 'centre' }).toBuffer();
   const mark = await sharp(emblem).resize(110).toBuffer();
   await sharp(art)
     .composite([{ input: mark, left: 48, top: 40 }])
