@@ -115,7 +115,8 @@ h2 + .table { margin-top: 32px; }
 .panel.is-open { flex-grow: 2.6; }
 .panel img { width: 100%; height: 100%; object-fit: cover; }
 /* Keep the person in view when the picture is cropped. */
-.panel img[src*='tech-engineer'] { object-position: 76% 50%; }
+.panel img[src*='ai-workshop'] { object-position: 92% 50%; }
+.horizon-ai-workshop img { object-position: 50% 88%; }
 .horizon-photo-office-phone img { object-position: 50% 42%; }
 .horizon-photo-office-talk img { object-position: 50% 30%; }
 .panel img[src*='stage-speaker'] { object-position: 62% 50%; }

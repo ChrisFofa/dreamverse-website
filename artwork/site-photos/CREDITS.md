@@ -11,7 +11,7 @@ Stock photos from Unsplash (free commercial use, no credit needed: https://unspl
 | keynote | photo-1561489404-42f13a2f09a2 | Design studio page |
 | delegates | photo-1700514077079-1d5211929f31 | Design studio page |
 | robot-arm | photo-1784821856280-401b76b03266 | Not used now |
-| tech-engineer | photo-1573164713988-8665fc963095 | AI Solutions, home |
+| tech-engineer | photo-1573164713988-8665fc963095 | Not used now |
 | meeting-room | photo-1573164574511-73c773193279 | Not used now |
 | office-phone | photo-1612115958726-9af4b6bd28d1 | Contact |
 | business-delegates | photo-1790725673700-bb71cfe8e74e | Events |

@@ -42,7 +42,6 @@ const images = {
   'photo-office-lounge': { src: 'site-photos/office-lounge.jpg', hero: true },
   'photo-reception': { src: 'site-photos/reception.jpg', hero: true },
   'photo-keynote': { src: 'site-photos/keynote.jpg', hero: true },
-  'photo-tech-engineer': { src: 'site-photos/tech-engineer.jpg', hero: true },
   'photo-office-talk': { src: 'site-photos/office-talk.jpg', hero: true },
   'photo-stage-speaker': { src: 'site-photos/stage-speaker.jpg', hero: true },
   'photo-partners': { src: 'site-photos/partners.jpg' },
@@ -58,6 +57,7 @@ const images = {
   // AI Solutions artwork, shown until hover.
   'ai-robotics': { src: 'ai/02-robotics-final.jpg' },
   'ai-workshop': { src: 'ai/03-corporate-workshop.jpg' },
+  'ai-presenter': { src: 'ai/03b-workshop-presenter.jpg' },
   'ai-learner': { src: 'ai/04-evening-learner.jpg' },
   'ai-bench': { src: 'ai/05-makers-bench.jpg' },
 };
@@ -67,7 +67,7 @@ const previews = {
   home: 'photo-city-dusk',
   events: 'photo-stage-speaker',
   nomoa: 'photo-desert-suite',
-  ai: 'photo-tech-engineer',
+  ai: 'ai-workshop',
 };
 
 async function open({ src }) {

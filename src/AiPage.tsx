@@ -18,9 +18,9 @@ const audiences: { name: string; path: string; art: ArtName; photo: ArtName; alt
   {
     name: 'Teams at work',
     path: '/ai/teams',
-    art: 'ai-workshop',
+    art: 'ai-presenter',
     photo: 'photo-team-meeting',
-    alt: 'Illustration of a facilitator leading an AI workshop for a team around a table',
+    alt: 'Illustration of a man in a suit pointing to an AI diagram on a large screen',
     text: 'Hands-on sessions with everyday AI tools: writing good prompts, checking the answers, and knowing what not to share.',
   },
   {
@@ -38,8 +38,8 @@ export function AiPage() {
     <SiteFrame theme="ai">
       <Hero
         title="AI Solutions"
-        art="photo-tech-engineer"
-        alt="An engineer working on her laptop beside glass-fronted server racks"
+        art="ai-workshop"
+        alt="Illustration of a presenter explaining AI on a large screen to a team with laptops around a boardroom table"
       >
         <p>
           AI, coding and robotics training for schools, teams and individuals in Zimbabwe. No age is too old to start.

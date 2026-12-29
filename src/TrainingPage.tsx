@@ -53,7 +53,7 @@ export const trainings: Training[] = [
     title: 'Teams at work',
     intro: 'Practical AI skills for the work your team already does. No coding needed.',
     hero: { name: 'photo-team-boardroom', alt: 'A presenter leading a session for a full table of colleagues in a modern boardroom' },
-    art: 'ai-workshop',
+    art: 'ai-presenter',
     topicsTitle: 'What your team could learn',
     topics: [
       ['Clear prompts', 'How to ask for what you need and improve the answer in a few steps.'],

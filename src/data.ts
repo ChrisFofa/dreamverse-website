@@ -29,6 +29,6 @@ export const ventures: Venture[] = [
     path: withBase('/ai'),
     summary: 'AI, coding and robotics training for schools, teams and individuals.',
     status: 'Coming soon',
-    cover: 'photo-tech-engineer',
+    cover: 'ai-workshop',
   },
 ];

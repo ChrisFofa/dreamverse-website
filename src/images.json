@@ -365,17 +365,6 @@
       1536
     ]
   },
-  "photo-tech-engineer": {
-    "width": 2400,
-    "height": 1602,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536,
-      2000
-    ]
-  },
   "photo-office-phone": {
     "width": 2400,
     "height": 1597,
@@ -497,6 +486,14 @@
       800,
       1200,
       1428
+    ]
+  },
+  "ai-presenter": {
+    "width": 560,
+    "height": 420,
+    "widths": [
+      480,
+      560
     ]
   }
 }

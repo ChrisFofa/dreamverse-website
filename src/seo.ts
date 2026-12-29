@@ -18,7 +18,7 @@ export type PageMeta = {
 
 const cityAlt = 'City office towers lit up at dusk, with light trails from passing cars';
 
-const aiAlt = 'An engineer working on her laptop beside glass-fronted server racks';
+const aiAlt = 'Illustration of a presenter explaining AI on a large screen to a team with laptops around a boardroom table';
 
 export const pages: PageMeta[] = [
   {

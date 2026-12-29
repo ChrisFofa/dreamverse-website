@@ -44,7 +44,7 @@ Type is DM Serif Display for headings and Inter for everything else, both served
 
 Full-size originals are in `artwork/` and are not published. `npm run images` turns them into small AVIF and WebP files in `public/img`, link previews in `public/og`, and the site icons. Run it after adding or changing a picture.
 
-The Nomoa page uses photographs carried over from nomoaafrica.com. Sources and licence are listed in `artwork/nomoa-photos/CREDITS.md`. The AI training and kit pages use photos listed in `artwork/ai-photos/CREDITS.md`. All other pages use photos listed in `artwork/site-photos/CREDITS.md`. The AI Solutions cards and training pages keep their brand illustrations; only the large classroom picture was replaced.
+The Nomoa page uses photographs carried over from nomoaafrica.com. Sources and licence are listed in `artwork/nomoa-photos/CREDITS.md`. The AI training and kit pages use photos listed in `artwork/ai-photos/CREDITS.md`. All other pages use photos listed in `artwork/site-photos/CREDITS.md`. The AI Solutions cards and training pages keep their brand illustrations; the cover is the workshop illustration, which replaced the large classroom picture.
 
 Choose photos that look modern, professional and well equipped. Feature Black professionals, learners and guests prominently, with a balance of men and women. Avoid large pictures that look poor or dusty. The AI page keeps its brand illustrations on the audience cards and kit panel; they change to photos on hover (`Reveal` in `src/ui.tsx`); on touch screens they change as they scroll into view.
 
