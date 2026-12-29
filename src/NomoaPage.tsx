@@ -56,7 +56,7 @@ const elsewhere: { name: string; art: ArtName; alt: string; places: string }[] =
 ];
 
 const activityPhotos: { art: ArtName; alt: string }[] = [
-  { art: 'photo-game-drive', alt: 'An open safari vehicle crossing dry red plains' },
+  { art: 'photo-desert-suite', alt: 'A luxury lodge suite with a curved timber deck at sunset' },
   { art: 'photo-balloons', alt: 'Three hot air balloons drifting over a river at sunrise' },
   { art: 'photo-canoe', alt: 'Two people paddling a canoe at dusk' },
 ];

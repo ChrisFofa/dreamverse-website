@@ -66,12 +66,9 @@ main:focus { outline: none; }
 .theme-parent .hero-tall .hero-copy { grid-template-columns: 1fr; }
 .hero h1 em { font-style: normal; color: var(--accent-text); }
 .horizon { display: block; margin-top: clamp(20px, 3vw, 44px); }
-.horizon img { width: 100%; height: clamp(220px, 50vw, 860px); object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 12%); mask-image: linear-gradient(transparent, #000 12%); }
+.horizon img { width: 100%; height: clamp(220px, 50vw, 860px); object-fit: cover; }
 .hero-short .horizon img { height: clamp(190px, 28vw, 400px); }
-.horizon[class*='horizon-photo-'] img { -webkit-mask-image: none; mask-image: none; }
-.horizon-events-stage img { object-position: 50% 10%; }
-.horizon-photo-giraffes-botswana img { object-position: 50% 85%; -webkit-mask-image: none; mask-image: none; }
-.horizon-ai-classroom img { object-position: 50% 78%; }
+.horizon-photo-giraffes-botswana img { object-position: 50% 85%; }
 
 /* ── Full-width bands ───────────────────────────────────── */
 .band { padding-block: clamp(56px, 8vw, 112px); scroll-margin-top: 0; }
@@ -117,6 +114,8 @@ h2 + .table { margin-top: 32px; }
 .panel { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; background: var(--ink); color: #fff; text-decoration: none; transition: flex-grow .5s cubic-bezier(.22, 1, .36, 1); }
 .panel.is-open { flex-grow: 2.6; }
 .panel img { width: 100%; height: 100%; object-fit: cover; }
+/* Keep the robot arm in view when its panel is narrow. */
+.panel img[src*='robot-arm'] { object-position: 32% 50%; }
 .panel picture { position: absolute; inset: 0; }
 .panel::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgb(20 19 21 / .9) 86%); }
 .panel-text { position: absolute; inset: auto 22px 20px; z-index: 1; }
@@ -151,7 +150,7 @@ h2 + .table { margin-top: 32px; }
 .photo-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(36px, 5vw, 60px); }
 .photo-strip img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .audiences { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(20px, 3vw, 40px); margin-top: 36px; }
-.audiences img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 80%; }
+.audiences img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .audiences h3 { margin-top: 18px; }
 .audiences a { text-decoration: none; }
 .more { display: inline-block; margin-top: 10px; font-weight: 600; color: var(--accent-text); text-decoration: underline; text-underline-offset: .22em; }
@@ -171,7 +170,7 @@ h2 + .table { margin-top: 32px; }
 /* ── Training pages and kit catalogue ───────────────────── */
 .crumb { display: inline-block; margin-bottom: 14px; padding: 6px 0; font-size: 16px; font-weight: 500; }
 .art-touch { display: block; width: 180px; margin-top: 28px; }
-.art-touch img { width: 180px; aspect-ratio: 1; object-fit: cover; object-position: 50% 80%; border-radius: 50%; }
+.art-touch img { width: 180px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 .photo-pair { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
 .photo-pair img { width: 100%; height: clamp(220px, 34vw, 440px); object-fit: cover; }
 .photo-pair + .small { margin-top: 14px; }
@@ -228,6 +227,7 @@ h2 + .table { margin-top: 32px; }
 .footer :focus-visible, .band-ink :focus-visible { outline-color: var(--accent); }
 .footer-name { font: 400 25px/1.2 var(--display); color: var(--paper); }
 .footer-label { color: #BDB4A6; }
+.footer-note { grid-column: 1 / -1; color: #BDB4A6; font-size: 15px; }
 
 /* ── Smaller screens ────────────────────────────────────── */
 @media (max-width: 900px) {

@@ -16,9 +16,9 @@ export type PageMeta = {
   redirect?: string;
 };
 
-const landscape = 'Illustration of an acacia tree on a ridge with a terracotta sun behind the hills';
+const cityAlt = 'City office towers lit up at dusk, with light trails from passing cars';
 
-const aiAlt = 'Illustration of a teacher and three pupils working with a small robot';
+const aiAlt = 'A white robotic arm on a workbench in a bright, modern lab';
 
 export const pages: PageMeta[] = [
   {
@@ -27,14 +27,14 @@ export const pages: PageMeta[] = [
     description:
       'Dreamverse is a holding company in Harare, Zimbabwe, building teams in African travel, conference management and practical AI training.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
   },
   {
     path: '/divisions',
     title: 'Our ventures | Dreamverse Group',
     description: 'The ventures behind Dreamverse: Nomoa for travel, Events & Conferences, and AI Solutions.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
   },
   {
     path: '/events',
@@ -42,7 +42,7 @@ export const pages: PageMeta[] = [
     description:
       'Professional conference organising from Harare: programme, registration, venues, sponsors and production for associations and institutions.',
     image: 'events',
-    imageAlt: 'Illustration of a speaker addressing a full conference hall',
+    imageAlt: 'A speaker presenting to a full audience in a modern, blue-lit event space',
   },
   {
     path: '/nomoa',
@@ -50,7 +50,7 @@ export const pages: PageMeta[] = [
     description:
       'Safaris, river journeys and community-led travel in Zimbabwe, Botswana, Namibia, Zambia and beyond, planned from Harare.',
     image: 'nomoa',
-    imageAlt: 'Giraffes crossing a green plain in Botswana under tall evening clouds',
+    imageAlt: 'A luxury lodge suite with a curved timber deck at sunset',
   },
   {
     path: '/ai',
@@ -100,21 +100,21 @@ export const pages: PageMeta[] = [
     title: 'Contact | Dreamverse Group',
     description: 'Call, WhatsApp or email Dreamverse in Harare, Zimbabwe.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
   },
   {
     path: '/privacy',
     title: 'Privacy | Dreamverse Group',
     description: 'What this website does and does not collect, and how messages you send us are handled.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
   },
   {
     path: '/webdev',
     title: 'Webdev studio | Dreamverse Group',
     description: 'Internal design studies and brand kits.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
     hidden: true,
   },
   {
@@ -122,7 +122,7 @@ export const pages: PageMeta[] = [
     title: 'Brand review | Dreamverse Group',
     description: 'Internal brand review page.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
     hidden: true,
   },
   ...['/pco', '/namoa', '/namoaaafrica'].map((path): PageMeta => ({
@@ -130,7 +130,7 @@ export const pages: PageMeta[] = [
     title: 'This page has moved | Dreamverse Group',
     description: 'This page has moved.',
     image: 'home',
-    imageAlt: landscape,
+    imageAlt: cityAlt,
     hidden: true,
     redirect: path === '/pco' ? '/events' : '/nomoa',
   })),
@@ -141,6 +141,6 @@ export const notFound: PageMeta = {
   title: 'Page not found | Dreamverse Group',
   description: 'That page does not exist.',
   image: 'home',
-  imageAlt: landscape,
+  imageAlt: cityAlt,
   hidden: true,
 };

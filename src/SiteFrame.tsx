@@ -56,6 +56,7 @@ export function SiteFrame({ children, theme = 'parent', contained = false }: Pro
             <p><a href={withBase('/contact')}>Contact</a></p>
             <p><a href={withBase('/privacy')}>Privacy</a></p>
           </nav>
+          <p className="footer-note">Photographs are stock examples and do not show our own premises, staff or clients.</p>
         </div>
       </footer>
     </div>

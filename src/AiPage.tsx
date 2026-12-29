@@ -10,25 +10,25 @@ const audiences: { name: string; path: string; art: ArtName; photo: ArtName; alt
   {
     name: 'Schools',
     path: '/ai/schools',
-    art: 'ai-robotics',
+    art: 'tint-coding-tablet',
     photo: 'photo-coding-tablet',
-    alt: 'Illustration of pupils watching two robots follow a glowing green track',
+    alt: "A pupil's hands on a tablet running block code, with small robot cubes around it",
     text: 'AI literacy, coding clubs and robotics for primary and secondary pupils, planned with teachers so it fits the curriculum.',
   },
   {
     name: 'Teams at work',
     path: '/ai/teams',
-    art: 'ai-workshop',
+    art: 'tint-team-meeting',
     photo: 'photo-team-meeting',
-    alt: 'Illustration of a facilitator leading an AI workshop for a team around a table',
+    alt: 'A team meeting around a table in a bright, glass-walled office',
     text: 'Hands-on sessions with everyday AI tools: writing good prompts, checking the answers, and knowing what not to share.',
   },
   {
     name: 'Individuals',
     path: '/ai/individuals',
-    art: 'ai-learner',
+    art: 'tint-learner-headphones',
     photo: 'photo-learner-headphones',
-    alt: 'Illustration of an older learner working on a laptop in the evening',
+    alt: 'A woman wearing headphones and learning on her laptop at home',
     text: 'For anyone curious, changing career or catching up. Start from where you are, at your own pace.',
   },
 ];
@@ -38,8 +38,8 @@ export function AiPage() {
     <SiteFrame theme="ai">
       <Hero
         title="AI Solutions"
-        art="ai-classroom"
-        alt="Illustration of a teacher guiding three pupils as they work with a small robot and a laptop"
+        art="photo-robot-arm"
+        alt="A white robotic arm on a workbench in a bright, modern lab"
       >
         <p>
           AI, coding and robotics training for schools, teams and individuals in Zimbabwe. No age is too old to start.
@@ -63,7 +63,6 @@ export function AiPage() {
             </a>
           ))}
         </div>
-        <p className="small photo-note">Photographs are examples from Unsplash.</p>
       </Band>
 
       <Band tone="sand">
@@ -72,8 +71,8 @@ export function AiPage() {
             <Reveal
               art={
                 <Art
-                  name="ai-bench"
-                  alt="Illustration of a workbench with a 3D printer, a robotic arm and glowing circuit boards"
+                  name="tint-robot-car"
+                  alt="A robot car kit with a distance sensor and visible wiring"
                   sizes="(max-width: 780px) 100vw, 560px"
                 />
               }

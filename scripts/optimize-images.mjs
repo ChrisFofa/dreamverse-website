@@ -7,27 +7,9 @@ import sharp from 'sharp';
 const WIDTHS = [480, 800, 1200, 1536];
 const PAPER = '#F6F2E9';
 
-// crop: [top, height] as fractions of the original, for wide landscape strips.
+// hero: also make a 2000px version. duotone: map dark to light onto the AI greens.
 const images = {
-  'home-horizon': { src: 'dreamverse/dreamverse-opt1-2.webp', crop: [0.4, 0.42] },
-  'ventures-horizon': { src: 'dreamverse/dreamverse-opt1-4.webp', crop: [0.41, 0.4] },
-  'contact-horizon': { src: 'dreamverse/dreamverse-opt1-3.webp', crop: [0.47, 0.42] },
-  'dreamverse-ridge': { src: 'dreamverse/dreamverse-opt1-1.webp', crop: [0.28, 0.7] },
-  'dreamverse-1': { src: 'dreamverse/dreamverse-opt1-1.webp' },
-  'dreamverse-2': { src: 'dreamverse/dreamverse-opt1-2.webp' },
-  'dreamverse-3': { src: 'dreamverse/dreamverse-opt1-3.webp' },
-  'dreamverse-4': { src: 'dreamverse/dreamverse-opt1-4.webp' },
-  'events-stage': { src: 'pco/01-main-stage.webp' },
-  'events-reception': { src: 'pco/02-networking-reception.webp' },
-  'events-panel': { src: 'pco/03-summit-panel.webp' },
-  'events-pavilion': { src: 'pco/04-event-pavilion.webp' },
-  'events-welcome': { src: 'pco/05-welcome-registration.webp' },
-  'nomoa-elephants': { src: 'nomoa/01-elephants-watering-hole.webp' },
-  'nomoa-drive': { src: 'nomoa/02-safari-drive-giraffes.webp' },
-  'nomoa-falls': { src: 'nomoa/03-victoria-falls.webp' },
-  'nomoa-mokoro': { src: 'nomoa/04-mokoro-okavango.webp' },
-  'nomoa-baobabs': { src: 'nomoa/05-baobabs-dusk.webp' },
-  'photo-giraffes-botswana': { src: 'nomoa-photos/giraffes-botswana.jpg', hero: true },
+  'photo-giraffes-botswana': { src: 'nomoa-photos/giraffes-botswana.jpg' },
   'photo-victoria-falls': { src: 'nomoa-photos/victoria-falls.jpg' },
   'photo-okavango-delta': { src: 'nomoa-photos/okavango-delta.jpg' },
   'photo-namib-coast': { src: 'nomoa-photos/namib-coast.jpg' },
@@ -39,11 +21,6 @@ const images = {
   'photo-balloons': { src: 'nomoa-photos/balloons.jpg' },
   'photo-canoe': { src: 'nomoa-photos/canoe.jpg' },
   'photo-river-lodge': { src: 'nomoa-photos/river-lodge.jpg' },
-  'ai-classroom': { src: 'ai/01-schools-coding-club.jpg' },
-  'ai-robotics': { src: 'ai/02-robotics-final.jpg' },
-  'ai-workshop': { src: 'ai/03-corporate-workshop.jpg' },
-  'ai-learner': { src: 'ai/04-evening-learner.jpg' },
-  'ai-bench': { src: 'ai/05-makers-bench.jpg' },
   'photo-coding-tablet': { src: 'ai-photos/coding-tablet.jpg' },
   'photo-computer-lab': { src: 'ai-photos/computer-lab.jpg' },
   'photo-esp32': { src: 'ai-photos/esp32.jpg' },
@@ -63,23 +40,47 @@ const images = {
   'photo-team-screen': { src: 'ai-photos/team-screen.jpg' },
   'photo-ultrasonic': { src: 'ai-photos/ultrasonic.jpg' },
   'photo-uno': { src: 'ai-photos/uno.jpg' },
+  'photo-city-dusk': { src: 'site-photos/city-dusk.jpg', hero: true },
+  'photo-office-lounge': { src: 'site-photos/office-lounge.jpg', hero: true },
+  'photo-reception': { src: 'site-photos/reception.jpg', hero: true },
+  'photo-keynote': { src: 'site-photos/keynote.jpg', hero: true },
+  'photo-robot-arm': { src: 'site-photos/robot-arm.jpg', hero: true },
+  'photo-desert-suite': { src: 'site-photos/desert-suite.jpg', hero: true },
+  'photo-colleagues': { src: 'site-photos/colleagues.jpg' },
+  'photo-delegates': { src: 'site-photos/delegates.jpg' },
+
+  // Green-tinted versions that turn to full colour on hover.
+  'tint-coding-tablet': { src: 'ai-photos/coding-tablet.jpg', duotone: true },
+  'tint-team-meeting': { src: 'ai-photos/team-meeting.jpg', duotone: true },
+  'tint-learner-headphones': { src: 'ai-photos/learner-headphones.jpg', duotone: true },
+  'tint-robot-car': { src: 'ai-photos/robot-car.jpg', duotone: true },
 };
 
 // 1200x630 link previews. JPEG, because WhatsApp and LinkedIn handle it reliably.
 const previews = {
-  home: 'home-horizon',
-  events: 'events-stage',
-  nomoa: 'photo-giraffes-botswana',
-  ai: 'ai-classroom',
+  home: 'photo-city-dusk',
+  events: 'photo-keynote',
+  nomoa: 'photo-desert-suite',
+  ai: 'photo-robot-arm',
 };
 
-async function open({ src, crop }) {
+const DARK = [24, 52, 28];
+const LIGHT = [226, 240, 218];
+
+async function duotone(file) {
+  const { data, info } = await sharp(file).greyscale().normalise().raw().toBuffer({ resolveWithObject: true });
+  const out = Buffer.alloc(info.width * info.height * 3);
+  for (let i = 0; i < info.width * info.height; i++) {
+    const t = data[i * info.channels] / 255;
+    for (let c = 0; c < 3; c++) out[i * 3 + c] = Math.round(DARK[c] + (LIGHT[c] - DARK[c]) * t);
+  }
+  return sharp(out, { raw: { width: info.width, height: info.height, channels: 3 } });
+}
+
+async function open({ src, duotone: tinted }) {
   const file = `artwork/${src}`;
   const { width, height } = await sharp(file).metadata();
-  if (!crop) return { image: sharp(file), width, height };
-  const h = Math.round(height * crop[1]);
-  const region = { left: 0, top: Math.round(height * crop[0]), width, height: h };
-  return { image: sharp(file).extract(region), width, height: h };
+  return { image: tinted ? await duotone(file) : sharp(file), width, height };
 }
 
 await mkdir('public/img', { recursive: true });
@@ -103,7 +104,7 @@ await writeFile('src/images.json', `${JSON.stringify(manifest, null, 2)}\n`);
 const emblem = 'artwork/dreamverse/hoopoe-emblem.png';
 for (const [name, source] of Object.entries(previews)) {
   const { image } = await open(images[source]);
-  const art = await image.resize(1200, 630, { fit: 'cover', position: name === 'ai' || name === 'nomoa' ? 'bottom' : 'centre' }).toBuffer();
+  const art = await image.resize(1200, 630, { fit: 'cover', position: 'centre' }).toBuffer();
   const mark = await sharp(emblem).resize(110).toBuffer();
   await sharp(art)
     .composite([{ input: mark, left: 48, top: 40 }])

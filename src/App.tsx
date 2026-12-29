@@ -45,8 +45,8 @@ function Home() {
     <SiteFrame>
       <Hero
         title={<>Possibilities, <em>connected.</em></>}
-        art="home-horizon"
-        alt="Illustration of an acacia tree on a dark ridge, with a terracotta sun setting behind the hills"
+        art="photo-city-dusk"
+        alt="City office towers lit up at dusk, with light trails from passing cars"
       >
         <p>
           Dreamverse is a holding company in Harare, Zimbabwe. We build specialist teams in travel, events and AI. Tell us what you need and we will put you in front of the right one.
@@ -90,8 +90,8 @@ function Home() {
       <Band>
         <div className="split split-art">
           <Art
-            name="dreamverse-ridge"
-            alt="Illustration of misty mountains and an acacia tree under a terracotta sun"
+            name="photo-colleagues"
+            alt="Two colleagues smiling as they look at a laptop together"
             sizes="(max-width: 780px) 100vw, 560px"
           />
           <div className="prose lead">
@@ -121,8 +121,8 @@ function Divisions() {
     <SiteFrame>
       <Hero
         title="Our ventures"
-        art="ventures-horizon"
-        alt="Illustration of an acacia tree in front of a mountain range and a terracotta sun"
+        art="photo-office-lounge"
+        alt="A modern office lounge with soft seating and glass meeting rooms"
         size="short"
       >
         <p>Each venture has its own team, its own work and its own look. Dreamverse is what connects them.</p>
@@ -153,8 +153,8 @@ function Contact() {
     <SiteFrame>
       <Hero
         title="Talk to us"
-        art="contact-horizon"
-        alt="Illustration of an acacia tree on a rocky slope with a mountain in the distance"
+        art="photo-reception"
+        alt="A bright reception area with a marble desk, wood panelling and plants"
         size="short"
       >
         <p>WhatsApp is quickest. If you would rather write, use the form or send an email.</p>

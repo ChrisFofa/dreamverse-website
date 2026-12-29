@@ -60,8 +60,8 @@ export function PcoPage() {
     <SiteFrame theme="pco">
       <Hero
         title="Events & Conferences"
-        art="events-stage"
-        alt="Illustration of a speaker at a podium in front of a pale blue sun, facing a full conference hall"
+        art="photo-keynote"
+        alt="A speaker presenting to a full audience in a modern, blue-lit event space"
       >
         <p>
           Professional conference organising for associations, institutions and companies. Careful planning beforehand, calm on the day.
@@ -105,8 +105,8 @@ export function PcoPage() {
       <Band>
         <div className="split split-art">
           <Art
-            name="events-welcome"
-            alt="Illustration of delegates queuing at a conference welcome desk"
+            name="photo-delegates"
+            alt="Delegates in business dress talking in a bright, glass-fronted foyer"
             sizes="(max-width: 780px) 100vw, 560px"
           />
           <div>

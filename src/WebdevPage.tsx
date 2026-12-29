@@ -16,62 +16,62 @@ type DemoSlide = {
 const demoSlides: DemoSlide[] = [
   {
     id: 'plenary',
-    src: artUrl('events-stage'),
+    src: artUrl('photo-keynote'),
     tag: '01 · Keynote Hall',
     title: 'Wide atmospheric plenary',
-    caption: 'Illustrative conference visual — suited to full-bleed hero framing and slow Ken Burns motion.',
+    caption: 'Example conference photo — suited to full-bleed hero framing and slow Ken Burns motion.',
   },
   {
     id: 'control',
-    src: artUrl('events-panel'),
-    tag: '02 · Production Desk',
-    title: 'Behind-the-scenes precision',
-    caption: 'Illustrative production visual — ideal for split editorial storytelling and process chapters.',
+    src: artUrl('photo-team-boardroom'),
+    tag: '02 · Boardroom',
+    title: 'A working session',
+    caption: 'Example meeting photo — ideal for split editorial storytelling and process chapters.',
   },
   {
     id: 'atrium',
-    src: artUrl('events-reception'),
+    src: artUrl('photo-delegates'),
     tag: '03 · Delegate Atrium',
     title: 'Human scale and networking',
-    caption: 'Illustrative delegate visual — works well in asymmetric bento grids and hover reveals.',
+    caption: 'Example delegate photo — works well in asymmetric bento grids and hover reveals.',
   },
   {
     id: 'exhibition',
-    src: artUrl('events-pavilion'),
-    tag: '04 · Exhibition Floor',
-    title: 'Spatial showcase & booths',
-    caption: 'Illustrative exhibition visual — strong candidate for peek carousels and lightbox inspection.',
+    src: artUrl('photo-office-lounge'),
+    tag: '04 · Office Lounge',
+    title: 'Calm modern interior',
+    caption: 'Example interior photo — strong candidate for peek carousels and lightbox inspection.',
   },
 ];
 
 const parentArtSlides: DemoSlide[] = [
   {
     id: 'opt1-1',
-    src: artUrl('dreamverse-1'),
-    tag: 'Option 1 · Frame 01',
-    title: 'Terracotta sun & ridge',
-    caption: 'Dreamverse Option 1 parent artwork — warm editorial illustration.',
+    src: artUrl('photo-city-dusk'),
+    tag: 'Group · Frame 01',
+    title: 'City at dusk',
+    caption: 'Example photo for the Dreamverse group pages.',
   },
   {
     id: 'opt1-2',
-    src: artUrl('dreamverse-2'),
-    tag: 'Option 1 · Frame 02',
-    title: 'Acacia silhouette & hills',
-    caption: 'Dreamverse Option 1 parent artwork — grounded horizon composition.',
+    src: artUrl('photo-office-lounge'),
+    tag: 'Group · Frame 02',
+    title: 'Modern office lounge',
+    caption: 'Example photo for the Dreamverse group pages.',
   },
   {
     id: 'opt1-3',
-    src: artUrl('dreamverse-3'),
-    tag: 'Option 1 · Frame 03',
-    title: 'High sun over misty peaks',
-    caption: 'Dreamverse Option 1 parent artwork — light atmospheric framing.',
+    src: artUrl('photo-reception'),
+    tag: 'Group · Frame 03',
+    title: 'Bright reception',
+    caption: 'Example photo for the Dreamverse group pages.',
   },
   {
     id: 'opt1-4',
-    src: artUrl('dreamverse-4'),
-    tag: 'Option 1 · Frame 04',
-    title: 'Layered ranges & warm sand',
-    caption: 'Dreamverse Option 1 parent artwork — balanced landscape depth.',
+    src: artUrl('photo-colleagues'),
+    tag: 'Group · Frame 04',
+    title: 'Colleagues at work',
+    caption: 'Example photo for the Dreamverse group pages.',
   },
 ];
 
@@ -574,7 +574,7 @@ export function WebdevPage() {
           <Kicker>Internal working studio · Live motion previews</Kicker>
           <h1>Image display &amp; motion styles</h1>
           <p>
-            Eight researched, real-world ways to present photography and artwork—animated live so you can feel each style before choosing what belongs on Dreamverse or its venture pages. All visuals below are working layout demos (Option 1 artwork and illustrative conference scenes), not past client proof.
+            Eight researched, real-world ways to present photography and artwork—animated live so you can feel each style before choosing what belongs on Dreamverse or its venture pages. All visuals below are working layout demos (stock photographs), not past client proof.
           </p>
         </div>
         <div className="wd-global-controls">
@@ -692,7 +692,7 @@ export function WebdevPage() {
             <Kicker>Current owner-reviewed kit</Kicker>
             <h2 id="dreamverse-brand-kit-title">Dreamverse brand kit</h2>
             <p className="brand-kit-summary">
-              The compact hoopoe is the selected Dreamverse logo emblem; the larger hoopoe is a separate mascot. This Preview applies the proposed warm palette, type pairing, and optional Option 1 landscape artwork on the Dreamverse parent pages only (not on venture pages).
+              The compact hoopoe is the selected Dreamverse logo emblem; the larger hoopoe is a separate mascot. This Preview applies the proposed warm palette, type pairing on the Dreamverse parent pages.
             </p>
           </div>
           <div className="brand-kit-actions">
@@ -752,7 +752,7 @@ export function WebdevPage() {
             <Kicker>Draft venture identity · emblem in development</Kicker>
             <h2 id="ai-brand-kit-title">AI Solutions brand kit</h2>
             <p className="brand-kit-summary">
-              Warm-paper palette with circuit green as the single highlight, the shared DM Serif Display + Inter pairing, and two artwork series. The disc-free Series B is applied to the AI Solutions page and its portfolio panel only. The emblem has not been chosen yet, so the venture uses a plain wordmark.
+              Warm-paper palette with circuit green as the single highlight and the shared DM Serif Display + Inter pairing. The AI page uses green-tinted photographs that turn to full colour on hover. The emblem has not been chosen yet, so the venture uses a plain wordmark.
             </p>
           </div>
           <div className="brand-kit-actions">
