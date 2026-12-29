@@ -39,7 +39,7 @@ export function Art({ name, alt, sizes, priority = false, className }: ArtProps)
 }
 
 /**
- * A tinted picture that gives way to a full-colour one. With a mouse it changes on hover or
+ * An illustration that gives way to something real. With a mouse it changes on hover or
  * keyboard focus of the surrounding `.reveal-link`; on touch screens, once scrolled into view.
  */
 export function Reveal({ art, children }: { art: ReactNode; children: ReactNode }) {

@@ -7,7 +7,7 @@ import sharp from 'sharp';
 const WIDTHS = [480, 800, 1200, 1536];
 const PAPER = '#F6F2E9';
 
-// hero: also make a 2000px version. duotone: map dark to light onto the AI greens.
+// hero: also make a 2000px version.
 const images = {
   'photo-giraffes-botswana': { src: 'nomoa-photos/giraffes-botswana.jpg' },
   'photo-victoria-falls': { src: 'nomoa-photos/victoria-falls.jpg' },
@@ -55,11 +55,11 @@ const images = {
   'photo-colleagues': { src: 'site-photos/colleagues.jpg' },
   'photo-delegates': { src: 'site-photos/delegates.jpg' },
 
-  // Green-tinted versions that turn to full colour on hover.
-  'tint-coding-tablet': { src: 'ai-photos/coding-tablet.jpg', duotone: true },
-  'tint-team-meeting': { src: 'ai-photos/team-meeting.jpg', duotone: true },
-  'tint-learner-smile': { src: 'site-photos/learner-smile.jpg', duotone: true },
-  'tint-robot-car': { src: 'ai-photos/robot-car.jpg', duotone: true },
+  // AI Solutions artwork, shown until hover.
+  'ai-robotics': { src: 'ai/02-robotics-final.jpg' },
+  'ai-workshop': { src: 'ai/03-corporate-workshop.jpg' },
+  'ai-learner': { src: 'ai/04-evening-learner.jpg' },
+  'ai-bench': { src: 'ai/05-makers-bench.jpg' },
 };
 
 // 1200x630 link previews. JPEG, because WhatsApp and LinkedIn handle it reliably.
@@ -70,23 +70,10 @@ const previews = {
   ai: 'photo-tech-engineer',
 };
 
-const DARK = [24, 52, 28];
-const LIGHT = [226, 240, 218];
-
-async function duotone(file) {
-  const { data, info } = await sharp(file).greyscale().normalise().raw().toBuffer({ resolveWithObject: true });
-  const out = Buffer.alloc(info.width * info.height * 3);
-  for (let i = 0; i < info.width * info.height; i++) {
-    const t = data[i * info.channels] / 255;
-    for (let c = 0; c < 3; c++) out[i * 3 + c] = Math.round(DARK[c] + (LIGHT[c] - DARK[c]) * t);
-  }
-  return sharp(out, { raw: { width: info.width, height: info.height, channels: 3 } });
-}
-
-async function open({ src, duotone: tinted }) {
+async function open({ src }) {
   const file = `artwork/${src}`;
   const { width, height } = await sharp(file).metadata();
-  return { image: tinted ? await duotone(file) : sharp(file), width, height };
+  return { image: sharp(file), width, height };
 }
 
 await mkdir('public/img', { recursive: true });

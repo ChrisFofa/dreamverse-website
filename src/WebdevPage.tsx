@@ -752,7 +752,7 @@ export function WebdevPage() {
             <Kicker>Draft venture identity · emblem in development</Kicker>
             <h2 id="ai-brand-kit-title">AI Solutions brand kit</h2>
             <p className="brand-kit-summary">
-              Warm-paper palette with circuit green as the single highlight and the shared DM Serif Display + Inter pairing. The AI page uses green-tinted photographs that turn to full colour on hover. The emblem has not been chosen yet, so the venture uses a plain wordmark.
+              Warm-paper palette with circuit green as the single highlight and the shared DM Serif Display + Inter pairing. The AI page uses its brand illustrations, which change to photographs on hover. The emblem has not been chosen yet, so the venture uses a plain wordmark.
             </p>
           </div>
           <div className="brand-kit-actions">

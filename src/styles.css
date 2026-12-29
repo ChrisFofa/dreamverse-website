@@ -153,7 +153,7 @@ h2 + .table { margin-top: 32px; }
 .photo-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(36px, 5vw, 60px); }
 .photo-strip img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .audiences { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(20px, 3vw, 40px); margin-top: 36px; }
-.audiences img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.audiences img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 80%; }
 .audiences h3 { margin-top: 18px; }
 .audiences a { text-decoration: none; }
 .more { display: inline-block; margin-top: 10px; font-weight: 600; color: var(--accent-text); text-decoration: underline; text-underline-offset: .22em; }
@@ -173,7 +173,7 @@ h2 + .table { margin-top: 32px; }
 /* ── Training pages and kit catalogue ───────────────────── */
 .crumb { display: inline-block; margin-bottom: 14px; padding: 6px 0; font-size: 16px; font-weight: 500; }
 .art-touch { display: block; width: 180px; margin-top: 28px; }
-.art-touch img { width: 180px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.art-touch img { width: 180px; aspect-ratio: 1; object-fit: cover; object-position: 50% 80%; border-radius: 50%; }
 .photo-pair { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
 .photo-pair img { width: 100%; height: clamp(220px, 34vw, 440px); object-fit: cover; }
 .photo-pair + .small { margin-top: 14px; }

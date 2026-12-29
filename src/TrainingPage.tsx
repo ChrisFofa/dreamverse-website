@@ -26,7 +26,7 @@ export const trainings: Training[] = [
     title: 'Schools',
     intro: 'AI, coding and robotics that pupils do with their hands, planned with the teachers who know them.',
     hero: { name: 'photo-computer-lab', alt: 'A bright modern computer classroom with rows of screens and a projector' },
-    art: 'tint-coding-tablet',
+    art: 'ai-robotics',
     topicsTitle: 'What pupils could learn',
     topics: [
       ['AI literacy', 'What AI is, where it goes wrong, and how to use it honestly for schoolwork.'],
@@ -53,7 +53,7 @@ export const trainings: Training[] = [
     title: 'Teams at work',
     intro: 'Practical AI skills for the work your team already does. No coding needed.',
     hero: { name: 'photo-team-boardroom', alt: 'A presenter leading a session for a full table of colleagues in a modern boardroom' },
-    art: 'tint-team-meeting',
+    art: 'ai-workshop',
     topicsTitle: 'What your team could learn',
     topics: [
       ['Clear prompts', 'How to ask for what you need and improve the answer in a few steps.'],
@@ -80,7 +80,7 @@ export const trainings: Training[] = [
     title: 'Individuals',
     intro: 'For the curious, the career changer and the person who thinks they left it too late. You did not.',
     hero: { name: 'photo-learner-desk', alt: 'A woman taking notes beside her laptop at a tidy desk' },
-    art: 'tint-robot-car',
+    art: 'ai-learner',
     topicsTitle: 'What you could learn',
     topics: [
       ['Getting started', 'Set up the main AI tools and find out what each is good for.'],

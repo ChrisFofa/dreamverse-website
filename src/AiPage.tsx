@@ -10,25 +10,25 @@ const audiences: { name: string; path: string; art: ArtName; photo: ArtName; alt
   {
     name: 'Schools',
     path: '/ai/schools',
-    art: 'tint-coding-tablet',
+    art: 'ai-robotics',
     photo: 'photo-coding-tablet',
-    alt: "A pupil's hands on a tablet running block code, with small robot cubes around it",
+    alt: 'Illustration of pupils watching two robots follow a glowing green track',
     text: 'AI literacy, coding clubs and robotics for primary and secondary pupils, planned with teachers so it fits the curriculum.',
   },
   {
     name: 'Teams at work',
     path: '/ai/teams',
-    art: 'tint-team-meeting',
+    art: 'ai-workshop',
     photo: 'photo-team-meeting',
-    alt: 'A team meeting around a table in a bright, glass-walled office',
+    alt: 'Illustration of a facilitator leading an AI workshop for a team around a table',
     text: 'Hands-on sessions with everyday AI tools: writing good prompts, checking the answers, and knowing what not to share.',
   },
   {
     name: 'Individuals',
     path: '/ai/individuals',
-    art: 'tint-learner-smile',
+    art: 'ai-learner',
     photo: 'photo-learner-smile',
-    alt: 'A smiling man working on his laptop at a white desk',
+    alt: 'Illustration of an older learner working on a laptop in the evening',
     text: 'For anyone curious, changing career or catching up. Start from where you are, at your own pace.',
   },
 ];
@@ -71,8 +71,8 @@ export function AiPage() {
             <Reveal
               art={
                 <Art
-                  name="tint-robot-car"
-                  alt="A robot car kit with a distance sensor and visible wiring"
+                  name="ai-bench"
+                  alt="Illustration of a workbench with a 3D printer, a robotic arm and glowing circuit boards"
                   sizes="(max-width: 780px) 100vw, 560px"
                 />
               }

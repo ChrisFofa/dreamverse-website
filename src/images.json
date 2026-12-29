@@ -365,36 +365,6 @@
       1536
     ]
   },
-  "tint-coding-tablet": {
-    "width": 2000,
-    "height": 1333,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536
-    ]
-  },
-  "tint-team-meeting": {
-    "width": 2000,
-    "height": 1333,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536
-    ]
-  },
-  "tint-robot-car": {
-    "width": 2000,
-    "height": 1333,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536
-    ]
-  },
   "photo-tech-engineer": {
     "width": 2400,
     "height": 1602,
@@ -489,14 +459,44 @@
       1536
     ]
   },
-  "tint-learner-smile": {
-    "width": 2400,
-    "height": 1599,
+  "ai-robotics": {
+    "width": 1428,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1428
+    ]
+  },
+  "ai-workshop": {
+    "width": 1536,
+    "height": 1024,
     "widths": [
       480,
       800,
       1200,
       1536
+    ]
+  },
+  "ai-learner": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "ai-bench": {
+    "width": 1428,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1428
     ]
   }
 }
