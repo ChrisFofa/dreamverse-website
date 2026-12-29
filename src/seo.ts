@@ -42,7 +42,7 @@ export const pages: PageMeta[] = [
     description:
       'Professional conference organising from Harare: programme, registration, venues, sponsors and production for associations and institutions.',
     image: 'events',
-    imageAlt: 'A man speaking to an audience from a stage lit in blue',
+    imageAlt: 'A man in a dark suit and tie standing at a podium',
   },
   {
     path: '/nomoa',

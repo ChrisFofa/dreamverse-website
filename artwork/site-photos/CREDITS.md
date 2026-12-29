@@ -17,7 +17,8 @@ Stock photos from Unsplash (free commercial use, no credit needed: https://unspl
 | business-delegates | photo-1790725673700-bb71cfe8e74e | Events |
 | learner-window | photo-1573162915955-6a8ba9d2fe20 | Not used now |
 | team-table | photo-1573164574397-dd250bc8a598 | Not used now |
-| stage-speaker | photo-1770392735602-e22dff1b0fb8 | Events, home, ventures |
+| stage-speaker | photo-1770392735602-e22dff1b0fb8 | Not used now |
+| podium-speaker | photo-1586812376597-d9dfcd4a3848 (bottom cropped to remove a university seal) | Events, home, ventures |
 | partners | photo-1739289671650-a5f3e0069d29 | Home |
 | office-talk | photo-1624555130858-7ea5b8192c49 | Ventures |
 | team-pair | photo-1653669486393-caa6a09ff771 | AI for teams |

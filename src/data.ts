@@ -15,7 +15,7 @@ export const ventures: Venture[] = [
     path: withBase('/events'),
     summary: 'Conference organising for associations, institutions and companies.',
     status: 'Taking briefs for 2027',
-    cover: 'photo-stage-speaker',
+    cover: 'photo-podium-speaker',
   },
   {
     name: 'Nomoa',

@@ -43,7 +43,7 @@ const images = {
   'photo-reception': { src: 'site-photos/reception.jpg', hero: true },
   'photo-keynote': { src: 'site-photos/keynote.jpg', hero: true },
   'photo-office-talk': { src: 'site-photos/office-talk.jpg', hero: true },
-  'photo-stage-speaker': { src: 'site-photos/stage-speaker.jpg', hero: true },
+  'photo-podium-speaker': { src: 'site-photos/podium-speaker.jpg', hero: true },
   'photo-partners': { src: 'site-photos/partners.jpg' },
   'photo-team-pair': { src: 'site-photos/team-pair.jpg' },
   'photo-learner-smile': { src: 'site-photos/learner-smile.jpg' },
@@ -65,7 +65,7 @@ const images = {
 // 1200x630 link previews. JPEG, because WhatsApp and LinkedIn handle it reliably.
 const previews = {
   home: 'photo-city-dusk',
-  events: 'photo-stage-speaker',
+  events: 'photo-podium-speaker',
   nomoa: 'photo-desert-suite',
   ai: 'ai-workshop',
 };

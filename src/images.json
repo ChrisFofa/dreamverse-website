@@ -397,17 +397,6 @@
       2000
     ]
   },
-  "photo-stage-speaker": {
-    "width": 2400,
-    "height": 1600,
-    "widths": [
-      480,
-      800,
-      1200,
-      1536,
-      2000
-    ]
-  },
   "photo-partners": {
     "width": 2400,
     "height": 1600,
@@ -494,6 +483,17 @@
     "widths": [
       480,
       560
+    ]
+  },
+  "photo-podium-speaker": {
+    "width": 2400,
+    "height": 1360,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536,
+      2000
     ]
   }
 }

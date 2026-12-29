@@ -60,8 +60,8 @@ export function PcoPage() {
     <SiteFrame theme="pco">
       <Hero
         title="Events & Conferences"
-        art="photo-stage-speaker"
-        alt="A man speaking to an audience from a stage lit in blue"
+        art="photo-podium-speaker"
+        alt="A man in a dark suit and tie standing at a podium"
       >
         <p>
           Professional conference organising for associations, institutions and companies. Careful planning beforehand, calm on the day.

@@ -119,7 +119,8 @@ h2 + .table { margin-top: 32px; }
 .horizon-ai-workshop img { object-position: 50% 88%; }
 .horizon-photo-office-phone img { object-position: 50% 42%; }
 .horizon-photo-office-talk img { object-position: 50% 30%; }
-.panel img[src*='stage-speaker'] { object-position: 62% 50%; }
+.panel img[src*='podium-speaker'] { object-position: 46% 50%; }
+.horizon-photo-podium-speaker img { object-position: 50% 60%; }
 .panel picture { position: absolute; inset: 0; }
 .panel::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgb(20 19 21 / .9) 86%); }
 .panel-text { position: absolute; inset: auto 22px 20px; z-index: 1; }
