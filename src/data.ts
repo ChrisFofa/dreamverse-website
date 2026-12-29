@@ -35,7 +35,7 @@ export const ventures: Venture[] = [
     label: 'Practical AI for organisations',
     summary: 'In development, coming soon.',
     status: 'Coming soon',
-    accent: '#1E4D8C',
-    cover: withBase('/assets/dreamverse-opt1-3.webp'),
+    accent: '#3F7039',
+    cover: withBase('/assets/ai-artwork/02-robotics-final.jpg'),
   },
 ];

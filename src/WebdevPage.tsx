@@ -737,6 +737,24 @@ export function WebdevPage() {
         <iframe className="brand-kit-viewer" src={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf#view=FitH')} title="Nomoa Africa safari and wildlife brand kit PDF" loading="lazy" />
         <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
       </section>
+
+      <section className="brand-kit-section" aria-labelledby="ai-brand-kit-title">
+        <div className="brand-kit-header">
+          <div>
+            <Kicker>Draft venture identity · emblem in development</Kicker>
+            <h2 id="ai-brand-kit-title">AI Solutions brand kit</h2>
+            <p className="brand-kit-summary">
+              Warm-paper palette with circuit green as the single highlight, the shared DM Serif Display + Inter pairing, and two artwork series. The disc-free Series B is applied to the AI Solutions page and its portfolio panel only. The emblem has not been chosen yet, so the venture uses a plain wordmark.
+            </p>
+          </div>
+          <div className="brand-kit-actions">
+            <a className="action-link" href={withBase('/assets/Dreamverse-AI-Solutions-Brand-Kit.pdf')} target="_blank" rel="noreferrer">Open PDF</a>
+            <a className="action-link" href={withBase('/assets/Dreamverse-AI-Solutions-Brand-Kit.pdf')} download="Dreamverse-AI-Solutions-Brand-Kit.pdf">Download PDF</a>
+          </div>
+        </div>
+        <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-AI-Solutions-Brand-Kit.pdf#view=FitH')} title="Dreamverse AI Solutions brand kit PDF" loading="lazy" />
+        <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
+      </section>
     </SiteFrame>
   );
 }

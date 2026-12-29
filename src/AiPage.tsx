@@ -1,11 +1,17 @@
 import { SiteFrame } from './SiteFrame';
+import { withBase } from './paths';
 
 function Kicker({ children }: { children: string }) {
   return <p className="kicker"><span aria-hidden="true" />{children}</p>;
 }
 
-function MediaSlot({ label, ratio = 'wide' }: { label: string; ratio?: string }) {
-  return <div className={`media-slot ${ratio}`}><span className="slot-mark">+</span><span>{label}</span></div>;
+function Artwork({ file, alt, className = 'square', caption }: { file: string; alt: string; className?: string; caption?: string }) {
+  return (
+    <figure className={`art-slot ${className}`}>
+      <img src={withBase(`/assets/ai-artwork/${file}`)} alt={alt} loading="lazy" />
+      {caption && <figcaption>{caption}</figcaption>}
+    </figure>
+  );
 }
 
 const trainingPillars = [
@@ -37,13 +43,18 @@ const hardwareItems = [
 
 export function AiPage() {
   return (
-    <SiteFrame pageLabel="AI Solutions" theme="venture">
+    <SiteFrame pageLabel="AI Solutions" theme="ai">
       <section className="page-intro">
         <Kicker>AI training &amp; solutions · Zimbabwe</Kicker>
         <h1>AI Solutions</h1>
         <p>
           AI training and solutions for schools, corporate companies and individuals who want to advance and learn more about AI skills. Don&apos;t get left behind in the AI race; no age is too old to start.
         </p>
+        <Artwork
+          file="01-schools-coding-club.jpg"
+          alt="Illustration of a teacher leaning in to guide three pupils working with a small robot and a laptop"
+          className="banner"
+        />
       </section>
 
       <section className="page-section">
@@ -78,6 +89,11 @@ export function AiPage() {
             <span className="hardware-chip" key={item}>{item}</span>
           ))}
         </div>
+        <Artwork
+          file="05-makers-bench.jpg"
+          alt="Illustration of a makers' bench with a 3D printer, a robotic arm and glowing circuit boards"
+          className="feature"
+        />
         <div className="tbd-section reveal-up" style={{ marginTop: '18px' }}>
           <span className="tbd-tag">Market note</span>
           <p>
@@ -97,6 +113,11 @@ export function AiPage() {
           <li>Supply-chain note: local retailers Netro Electronics, BlitzTech Electronics and Synergy Robotics stock DFRobot, Waveshare, Arduino, ESP32 and Raspberry Pi lines; South Africa (PiShop) and Shenzhen (Made-in-China, Alibaba) are the import routes.</li>
           <li>First edition runs lean and sponsored, judged by school signups for training and hardware, not by event profit.</li>
         </ul>
+        <Artwork
+          file="02-robotics-final.jpg"
+          alt="Illustration of pupils watching two robots follow a glowing green track at a robotics final"
+          className="feature"
+        />
         <p className="tbd-note">Owner to confirm: pilot school list, category, venue, judges, prize hardware, and sponsor approach.</p>
       </section>
 
@@ -123,7 +144,18 @@ export function AiPage() {
         <p className="tbd-note">Owner to supply the PDF file; the button then links to the download instead of email.</p>
       </section>
 
-      <section className="page-section"><Kicker>Media &amp; evidence</Kicker><div className="media-grid"><MediaSlot label="AI training or robotics workshop image placeholder" ratio="wide" /><MediaSlot label="Hardware kit photo placeholder" ratio="square" /></div></section>
+      <section className="page-section"><Kicker>Venture artwork</Kicker><div className="media-grid">
+        <Artwork
+          file="03-corporate-workshop.jpg"
+          alt="Illustration of a facilitator leading a practical AI workshop for a corporate team"
+          caption="Corporate teams · Illustrative artwork, to be replaced with real workshop photography."
+        />
+        <Artwork
+          file="04-evening-learner.jpg"
+          alt="Illustration of an older learner working on a laptop in the evening"
+          caption="Individuals · Illustrative artwork. No age is too old to start."
+        />
+      </div></section>
       <section className="page-section"><a className="action-link" href="mailto:info@dreamverse.africa">Write to us <span aria-hidden="true">↗</span></a></section>
     </SiteFrame>
   );

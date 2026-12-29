@@ -4,7 +4,7 @@ import { withBase } from './paths';
 type Props = {
   children: ReactNode;
   pageLabel?: string;
-  theme?: 'parent' | 'venture' | 'nomoa' | 'pco';
+  theme?: 'parent' | 'venture' | 'nomoa' | 'pco' | 'ai';
 };
 
 export function SiteFrame({ children, pageLabel, theme = 'parent' }: Props) {
@@ -15,7 +15,9 @@ export function SiteFrame({ children, pageLabel, theme = 'parent' }: Props) {
         ? 'venture-surface pco-surface'
         : theme === 'nomoa'
           ? 'venture-surface nomoa-surface'
-          : 'venture-surface';
+          : theme === 'ai'
+            ? 'venture-surface ai-surface'
+            : 'venture-surface';
 
   return (
     <div className={`site-shell ${surfaceClass}`}>

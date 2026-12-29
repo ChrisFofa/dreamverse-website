@@ -878,3 +878,32 @@ body:has(.nomoa-surface) { color: #252426; background: linear-gradient(rgba(246,
 .pco-surface .tbd-note { color: #5F7D95; }
 .pco-surface .tbd-placeholder { border-color: rgba(168, 193, 212, .6); color: #5F7D95; }
 .pco-surface .guide-download.tbd-section .guide-btn { border-color: #5F7D95; background: #5F7D95; }
+
+/* AI Solutions venture identity (draft kit v1). Circuit green #62A05C is the single
+   highlight; #3F7039 is its darker tint for small text, which needs more contrast. */
+body:has(.ai-surface) { color: #252426; background: linear-gradient(rgba(246, 242, 233, .92), rgba(246, 242, 233, .92)), url('/assets/dreamverse-opt1-1.webp') center 22% / cover no-repeat fixed #F6F2E9; }
+.ai-surface { color: #252426; }
+.ai-surface .topbar, .ai-surface .page-ribbon, .ai-surface .footer, .ai-surface .page-section { border-color: #E8D9C5; }
+.ai-surface .page-ribbon, .ai-surface .kicker { color: #3F7039; }
+.ai-surface .kicker > span { background: #62A05C; }
+.ai-surface .nav a:hover, .ai-surface .nav a:focus-visible { color: #3F7039; }
+.ai-surface .action-link { border-color: #252426; color: #252426; }
+.ai-surface .action-link:hover, .ai-surface .action-link:focus-visible { background: #62A05C; border-color: #62A05C; color: #252426; }
+.ai-surface .ai-pillar, .ai-surface .hardware-chip, .ai-surface .guide-download { border-color: #E8D9C5; background: #FAF7F0; }
+.ai-surface .ai-pillar p { color: #50554f; }
+.ai-surface .ai-pillar .pillar-tag { background: rgba(98, 160, 92, .16); color: #3F7039; }
+.ai-surface .tbd-section { border-color: #62A05C; background: #FAF7F0; }
+.ai-surface .tbd-tag { background: #3F7039; }
+.ai-surface .tbd-section h2, .ai-surface .tbd-section h3 { color: #252426; }
+.ai-surface .tbd-section p, .ai-surface .tbd-section li { color: #50554f; }
+.ai-surface .tbd-section .tbd-note, .ai-surface .tbd-placeholder { color: #3F7039; }
+.ai-surface .tbd-placeholder { border-color: rgba(98, 160, 92, .55); }
+.ai-surface .ai-store-frame { border-color: #E8D9C5; background: #F6F2E9; }
+.ai-surface .ai-store-frame .store-mark { color: #62A05C; }
+.ai-surface .guide-btn { border-color: #252426; background: #252426; color: #F6F2E9; }
+.ai-surface .art-slot figcaption { color: #3F7039; }
+.ai-surface .art-slot.banner { margin-top: 36px; }
+.ai-surface .art-slot.banner img { aspect-ratio: 2 / 1; object-position: center 80%; }
+.ai-surface .media-grid .art-slot img { height: auto; aspect-ratio: 3 / 2; }
+.ai-surface .art-slot.feature { margin-top: 22px; }
+.ai-surface .art-slot.feature img { aspect-ratio: 2 / 1; object-position: center 85%; }
