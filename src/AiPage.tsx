@@ -1,23 +1,33 @@
 import { whatsappLink } from './contact';
 import { SiteFrame } from './SiteFrame';
-import { Art, Band, Hero, type ArtName } from './ui';
+import { products } from './kit';
+import { withBase } from './paths';
+import { Art, Band, Hero, Reveal, type ArtName } from './ui';
 
-const audiences: { name: string; art: ArtName; alt: string; text: string }[] = [
+const shelf = ['microbit', 'robot-car', 'raspberry-pi-5', '3d-printer'];
+
+const audiences: { name: string; path: string; art: ArtName; photo: ArtName; alt: string; text: string }[] = [
   {
     name: 'Schools',
+    path: '/ai/schools',
     art: 'ai-robotics',
+    photo: 'photo-coding-tablet',
     alt: 'Illustration of pupils watching two robots follow a glowing green track',
     text: 'AI literacy, coding clubs and robotics for primary and secondary pupils, planned with teachers so it fits the curriculum.',
   },
   {
     name: 'Teams at work',
+    path: '/ai/teams',
     art: 'ai-workshop',
+    photo: 'photo-team-meeting',
     alt: 'Illustration of a facilitator leading an AI workshop for a team around a table',
     text: 'Hands-on sessions with everyday AI tools: writing good prompts, checking the answers, and knowing what not to share.',
   },
   {
     name: 'Individuals',
+    path: '/ai/individuals',
     art: 'ai-learner',
+    photo: 'photo-learner-headphones',
     alt: 'Illustration of an older learner working on a laptop in the evening',
     text: 'For anyone curious, changing career or catching up. Start from where you are, at your own pace.',
   },
@@ -43,27 +53,47 @@ export function AiPage() {
         <h2>Who it is for</h2>
         <div className="audiences">
           {audiences.map((audience) => (
-            <article key={audience.name}>
-              <Art name={audience.art} alt={audience.alt} sizes="(max-width: 780px) 100vw, 380px" />
+            <a key={audience.name} className="reveal-link" href={withBase(audience.path)}>
+              <Reveal art={<Art name={audience.art} alt={audience.alt} sizes="(max-width: 780px) 100vw, 380px" />}>
+                <Art name={audience.photo} alt="" sizes="(max-width: 780px) 100vw, 380px" />
+              </Reveal>
               <h3>{audience.name}</h3>
               <p>{audience.text}</p>
-            </article>
+              <span className="more">What to expect</span>
+            </a>
           ))}
         </div>
+        <p className="small photo-note">Photographs are examples from Unsplash.</p>
       </Band>
 
       <Band tone="sand">
         <div className="split split-art">
-          <Art
-            name="ai-bench"
-            alt="Illustration of a workbench with a 3D printer, a robotic arm and glowing circuit boards"
-            sizes="(max-width: 780px) 100vw, 560px"
-          />
+          <a className="reveal-link" href={withBase('/ai/kit')} aria-label="Browse the kit catalogue">
+            <Reveal
+              art={
+                <Art
+                  name="ai-bench"
+                  alt="Illustration of a workbench with a 3D printer, a robotic arm and glowing circuit boards"
+                  sizes="(max-width: 780px) 100vw, 560px"
+                />
+              }
+            >
+              <span className="shelf">
+                {products.filter((product) => shelf.includes(product.slug)).map((product) => (
+                  <span key={product.slug} className="shelf-item">
+                    <Art name={product.photo} alt="" sizes="260px" />
+                    <span>{product.name}</span>
+                  </span>
+                ))}
+              </span>
+            </Reveal>
+          </a>
           <div className="prose lead">
             <h2>Kit for the classroom</h2>
             <p>
               Training goes further when learners can build something. We are setting up supply of BBC micro:bit, ESP32 and Raspberry Pi boards, sensors, robotics kits and 3D printers for schools and clubs.
             </p>
+            <p><a className="button" href={withBase('/ai/kit')}>Browse the kit</a></p>
           </div>
         </div>
       </Band>

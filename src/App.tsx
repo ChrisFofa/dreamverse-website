@@ -8,6 +8,9 @@ import { SiteFrame } from './SiteFrame';
 import { PcoPage } from './PcoPage';
 import { NomoaPage } from './NomoaPage';
 import { AiPage } from './AiPage';
+import { TrainingPage, trainings } from './TrainingPage';
+import { KitPage, ProductPage } from './KitPage';
+import { products } from './kit';
 import { PrivacyPage } from './PrivacyPage';
 
 // The design studio is heavy and internal, so visitors never download it.
@@ -231,7 +234,14 @@ function Redirect({ to }: { to: string }) {
 }
 
 export default function App() {
-  switch (currentRoute()) {
+  const route = currentRoute();
+  const training = trainings.find((item) => route === `/ai/${item.slug}`);
+  if (training) return <TrainingPage training={training} />;
+  const product = products.find((item) => route === `/ai/kit/${item.slug}`);
+  if (product) return <ProductPage product={product} />;
+
+  switch (route) {
+    case '/ai/kit': return <KitPage />;
     case '/': return <Home />;
     case '/divisions': return <Divisions />;
     case '/events': return <PcoPage />;

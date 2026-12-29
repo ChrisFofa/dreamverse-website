@@ -29,7 +29,7 @@ export function SiteFrame({ children, theme = 'parent', contained = false }: Pro
         </a>
         <nav className="nav" aria-label="Main navigation">
           {menu.map((item) => (
-            <a key={item.path} href={withBase(item.path)} aria-current={route === item.path ? 'page' : undefined}>
+            <a key={item.path} href={withBase(item.path)} aria-current={route === item.path || route.startsWith(`${item.path}/`) ? 'page' : undefined}>
               {item.label}
             </a>
           ))}

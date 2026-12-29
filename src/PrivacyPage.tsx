@@ -8,7 +8,7 @@ export function PrivacyPage() {
       <Band>
         <div className="prose policy">
           <h1>Privacy</h1>
-          <p className="lead">The short version: this website does not track you, set cookies or store what you type.</p>
+          <p className="lead">The short version: this website does not track you, set cookies or send us what you type.</p>
           <p className="muted">Last updated 29 December 2026</p>
 
           <h2>When you browse</h2>
@@ -19,6 +19,10 @@ export function PrivacyPage() {
           <h2>When you use a form</h2>
           <p>
             Our forms write a message and open it in WhatsApp or your email app. Nothing reaches us until you press send there. WhatsApp and your email provider handle the message under their own privacy policies.
+          </p>
+
+          <p>
+            If you add products to your list in the kit catalogue, the list is kept in your own browser until you close the tab. We cannot see it.
           </p>
 
           <h2>When you message us</h2>

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import manifest from './images.json';
 import { withBase } from './paths';
 
@@ -35,6 +35,31 @@ export function Art({ name, alt, sizes, priority = false, className }: ArtProps)
         decoding={priority ? 'sync' : 'async'}
       />
     </picture>
+  );
+}
+
+/**
+ * An illustration that gives way to something real. With a mouse it changes on hover or
+ * keyboard focus of the surrounding `.reveal-link`; on touch screens, once scrolled into view.
+ */
+export function Reveal({ art, children }: { art: ReactNode; children: ReactNode }) {
+  const box = useRef<HTMLSpanElement>(null);
+  const [seen, setSeen] = useState(false);
+
+  useEffect(() => {
+    if (!box.current || !window.matchMedia('(hover: none)').matches) return;
+    const observer = new IntersectionObserver(([entry]) => setSeen(entry.isIntersecting), {
+      rootMargin: '-30% 0px -30% 0px',
+    });
+    observer.observe(box.current);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <span ref={box} className={`reveal ${seen ? 'is-seen' : ''}`}>
+      {art}
+      <span className="reveal-real">{children}</span>
+    </span>
   );
 }
 

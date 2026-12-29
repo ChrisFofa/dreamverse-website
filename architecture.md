@@ -8,6 +8,8 @@ A static React 19, TypeScript and Vite 7 site, published to GitHub Pages under `
 | --- | --- |
 | Routes, home, ventures and contact pages | `src/App.tsx` |
 | Venture pages | `src/PcoPage.tsx`, `src/NomoaPage.tsx`, `src/AiPage.tsx` |
+| Schools, teams and individuals pages | `src/TrainingPage.tsx` |
+| Kit catalogue, product pages and quote list | `src/KitPage.tsx`, products in `src/kit.ts` |
 | Privacy notice | `src/PrivacyPage.tsx` |
 | Header, menu and footer | `src/SiteFrame.tsx` |
 | Page titles, descriptions and link previews | `src/seo.ts` |
@@ -42,7 +44,13 @@ Type is DM Serif Display for headings and Inter for everything else, both served
 
 Full-size originals are in `artwork/` and are not published. `npm run images` turns them into small AVIF and WebP files in `public/img`, link previews in `public/og`, and the site icons. Run it after adding or changing a picture.
 
-The Nomoa page uses photographs carried over from nomoaafrica.com. Sources and licence are listed in `artwork/nomoa-photos/CREDITS.md`. The other pages use the brand illustrations.
+The Nomoa page uses photographs carried over from nomoaafrica.com. Sources and licence are listed in `artwork/nomoa-photos/CREDITS.md`. The AI training and kit pages use photos listed in `artwork/ai-photos/CREDITS.md`. The other pages use the brand illustrations.
+
+Choose photos that look modern, professional and well equipped. On the AI page, illustrations change to photos on hover (`Reveal` in `src/ui.tsx`); on touch screens they change as they scroll into view.
+
+## Kit catalogue
+
+There is no online payment. Visitors build a list and send it on WhatsApp. GitHub Pages does not allow online shops, so move to other hosting before taking orders at scale.
 
 ## Open question
 

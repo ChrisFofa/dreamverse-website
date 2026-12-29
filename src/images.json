@@ -341,5 +341,195 @@
       1200,
       1536
     ]
+  },
+  "photo-coding-tablet": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-computer-lab": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-esp32": {
+    "width": 1280,
+    "height": 983,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "photo-learner-cafe": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-learner-desk": {
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-learner-headphones": {
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-microbit": {
+    "width": 1280,
+    "height": 851,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "photo-pi5": {
+    "width": 1280,
+    "height": 946,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "photo-pico": {
+    "width": 1280,
+    "height": 1098,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "photo-printer": {
+    "width": 1280,
+    "height": 1545,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "photo-robot-blocks-kit": {
+    "width": 2000,
+    "height": 2000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-robot-blocks": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-robot-car": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-team-boardroom": {
+    "width": 2000,
+    "height": 1335,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-team-laptops": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-team-meeting": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-team-screen": {
+    "width": 2000,
+    "height": 1320,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "photo-ultrasonic": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "photo-uno": {
+    "width": 1280,
+    "height": 963,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
   }
 }

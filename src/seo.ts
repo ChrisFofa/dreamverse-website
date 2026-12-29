@@ -1,5 +1,7 @@
 // One place for page titles, descriptions and link previews.
 // vite.config.ts turns each entry into its own HTML file at build time.
+import { products } from './kit';
+
 export const SITE_URL = 'https://chrisfofa.github.io/dreamverse-website';
 
 export type PageMeta = {
@@ -15,6 +17,8 @@ export type PageMeta = {
 };
 
 const landscape = 'Illustration of an acacia tree on a ridge with a terracotta sun behind the hills';
+
+const aiAlt = 'Illustration of a teacher and three pupils working with a small robot';
 
 export const pages: PageMeta[] = [
   {
@@ -54,8 +58,43 @@ export const pages: PageMeta[] = [
     description:
       'Practical AI, coding and robotics training for schools, teams and individuals in Zimbabwe. No age is too old to start.',
     image: 'ai',
-    imageAlt: 'Illustration of a teacher and three pupils working with a small robot',
+    imageAlt: aiAlt,
   },
+  {
+    path: '/ai/schools',
+    title: 'AI, coding and robotics for schools | Dreamverse AI Solutions',
+    description: 'What to expect from AI literacy, coding and robotics sessions for primary and secondary schools.',
+    image: 'ai',
+    imageAlt: aiAlt,
+  },
+  {
+    path: '/ai/teams',
+    title: 'AI training for teams at work | Dreamverse AI Solutions',
+    description: 'Hands-on AI training for teams: better prompts, checked answers and safe use of company information.',
+    image: 'ai',
+    imageAlt: aiAlt,
+  },
+  {
+    path: '/ai/individuals',
+    title: 'Learn AI at your own pace | Dreamverse AI Solutions',
+    description: 'Practical AI and coding for beginners, career changers and anyone curious. No age is too old to start.',
+    image: 'ai',
+    imageAlt: aiAlt,
+  },
+  {
+    path: '/ai/kit',
+    title: 'Robotics kits and hardware | Dreamverse AI Solutions',
+    description: 'Boards, sensors, robot kits and 3D printers for schools and clubs. Build a list and ask for a quote.',
+    image: 'ai',
+    imageAlt: aiAlt,
+  },
+  ...products.map((product): PageMeta => ({
+    path: `/ai/kit/${product.slug}`,
+    title: `${product.name} | Dreamverse kit`,
+    description: product.summary,
+    image: 'ai',
+    imageAlt: aiAlt,
+  })),
   {
     path: '/contact',
     title: 'Contact | Dreamverse Group',
