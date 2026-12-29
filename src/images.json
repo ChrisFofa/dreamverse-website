@@ -1,0 +1,224 @@
+{
+  "home-horizon": {
+    "width": 1200,
+    "height": 630,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "ventures-horizon": {
+    "width": 1200,
+    "height": 600,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "contact-horizon": {
+    "width": 1200,
+    "height": 630,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "dreamverse-ridge": {
+    "width": 1200,
+    "height": 1050,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "dreamverse-1": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "dreamverse-2": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "dreamverse-3": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "dreamverse-4": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "events-stage": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "events-reception": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "events-panel": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "events-pavilion": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "events-welcome": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "nomoa-elephants": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "nomoa-drive": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "nomoa-falls": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "nomoa-mokoro": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "nomoa-baobabs": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "ai-classroom": {
+    "width": 1282,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1282
+    ]
+  },
+  "ai-robotics": {
+    "width": 1428,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1428
+    ]
+  },
+  "ai-workshop": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "ai-learner": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "ai-bench": {
+    "width": 1428,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1428
+    ]
+  }
+}

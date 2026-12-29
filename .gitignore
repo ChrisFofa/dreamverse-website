@@ -1,3 +1,6 @@
 node_modules/
 dist/
 tsconfig.tsbuildinfo
+
+# Private draft notes: never publish
+private-notes/

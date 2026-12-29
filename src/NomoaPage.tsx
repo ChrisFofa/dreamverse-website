@@ -1,0 +1,194 @@
+import { nomoaEmail, whatsappLink } from './contact';
+import { MessageForm } from './MessageForm';
+import { SiteFrame } from './SiteFrame';
+import { Art, Band, Hero, type ArtName } from './ui';
+
+// Content brought over from nomoaafrica.com.
+const featured: { name: string; art: ArtName; alt: string; text: string; places: string }[] = [
+  {
+    name: 'Zimbabwe',
+    art: 'nomoa-falls',
+    alt: 'Illustration of Victoria Falls with two people looking out from the cliff',
+    text: 'Feel the spray from the rainforest path at Victoria Falls, hike the misty Eastern Highlands, and look for rhino among the granite hills and rock paintings of Matobo.',
+    places: 'Victoria Falls, Eastern Highlands, Matobo, Ramsar wetlands',
+  },
+  {
+    name: 'Botswana',
+    art: 'nomoa-mokoro',
+    alt: 'Illustration of a guide poling a mokoro through the reeds at sunset',
+    text: 'Cross the Okavango by mokoro, watch elephant herds from the Chobe River, and sleep out under the stars.',
+    places: 'Okavango Delta, Chobe',
+  },
+  {
+    name: 'Namibia',
+    art: 'nomoa-drive',
+    alt: 'Illustration of a safari vehicle overlooking giraffes in the mist',
+    text: 'Track desert elephants in Damaraland, see the engravings at Twyfelfontein, and walk the windswept Skeleton Coast.',
+    places: 'Damaraland, Zambezi Region, Skeleton Coast',
+  },
+];
+
+const elsewhere = [
+  ['Zambia', 'Livingstone, South Luangwa, Bangweulu Wetlands'],
+  ['South Africa', 'Cape Town, Wild Coast, iSimangaliso'],
+  ['Tanzania', 'Serengeti, Kilimanjaro, Kilombero wetlands'],
+  ['Mauritius', 'Lagoons, reefs and green hills'],
+  ['Rodrigues', 'Coral restoration and slow island life'],
+];
+
+const trips = [
+  ['Victoria Falls Eco Adventure', 'Zimbabwe', '5 days'],
+  ['Hot Air Balloon Safari', 'Zimbabwe', '1 day'],
+  ['Sustainable Botswana Delta', 'Botswana', '8 days'],
+  ['Kruger Conservation Safari', 'South Africa', '6 days'],
+  ['Cape Town Community Tour', 'South Africa', '5 days'],
+  ['Serengeti Eco Experience', 'Tanzania', '6 days'],
+  ['Sustainable Kilimanjaro Trek', 'Tanzania', '9 days'],
+  ['Maasai Cultural Immersion', 'Kenya', '4 days'],
+  ['Ethiopian Coffee and Culture', 'Ethiopia', '7 days'],
+];
+
+const experiences = [
+  ['On the water', 'Houseboat safaris, silent river cruises, canoeing, natural pools, trout and bream fishing'],
+  ['On foot and on wheels', 'Walking safaris, mountain hiking, mountain biking, scenic bikeathons, quad biking, camping'],
+  ['Culture and craft', 'Cultural walks, village festivals, stone carving workshops'],
+  ['Food and gatherings', 'Bush dining, day picnics, local food, bush parties, family reunions'],
+  ['Learning and giving back', 'Eco school trips, team building, tree planting, community gardens, sanctuary visits'],
+];
+
+export function NomoaPage() {
+  return (
+    <SiteFrame theme="nomoa">
+      <Hero
+        title="Nomoa"
+        art="nomoa-elephants"
+        alt="Illustration of an elephant family at a watering hole beneath a golden sun and an acacia tree"
+      >
+        <p>
+          Travel across Africa that is good for the people who live there and the places you came to see. Planned from Harare.
+        </p>
+        <div className="actions">
+          <a className="button" href="#plan">Plan a trip</a>
+          <a className="text-link" href="#trips">See trip ideas</a>
+        </div>
+      </Hero>
+
+      <Band>
+        <div className="split">
+          <h2>Why we travel this way</h2>
+          <div className="prose lead">
+            <p>
+              Tourism often passes straight through the communities and landscapes that make a place worth visiting. We try to do the opposite: local guides, community-run lodges where we can, and small groups that leave little behind.
+            </p>
+            <p>
+              Our trips currently run as Inside Africa Safaris and are moving under the Nomoa name.
+            </p>
+          </div>
+        </div>
+      </Band>
+
+      <Band tone="sand">
+        <h2>Where we go</h2>
+        <div className="places">
+          {featured.map((place) => (
+            <article key={place.name}>
+              <Art name={place.art} alt={place.alt} sizes="(max-width: 780px) 100vw, 640px" />
+              <div>
+                <h3>{place.name}</h3>
+                <p>{place.text}</p>
+                <p className="muted">{place.places}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <dl className="rows rows-wide">
+          {elsewhere.map(([country, places]) => (
+            <div key={country}><dt>{country}</dt><dd>{places}</dd></div>
+          ))}
+        </dl>
+      </Band>
+
+      <Band id="trips">
+        <div className="split">
+          <div className="prose">
+            <h2>Trip ideas</h2>
+            <p>Use these as starting points. Dates, route and price are worked out with you, so ask for a current quote.</p>
+          </div>
+          <table className="table">
+            <thead>
+              <tr><th scope="col">Trip</th><th scope="col">Country</th><th scope="col">Length</th></tr>
+            </thead>
+            <tbody>
+              {trips.map(([trip, country, length]) => (
+                <tr key={trip}><th scope="row">{trip}</th><td>{country}</td><td>{length}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Band>
+
+      <Band tone="accent">
+        <div className="split">
+          <h2>Things to do along the way</h2>
+          <dl className="rows">
+            {experiences.map(([title, text]) => (
+              <div key={title}><dt>{title}</dt><dd>{text}</dd></div>
+            ))}
+          </dl>
+        </div>
+      </Band>
+
+      <Band>
+        <div className="split split-art">
+          <Art
+            name="nomoa-baobabs"
+            alt="Illustration of two baobab trees at dusk with a golden sun between them"
+            sizes="(max-width: 780px) 100vw, 560px"
+          />
+          <div className="prose lead">
+            <h2>For lodges and operators</h2>
+            <p>
+              We are also building an ESG practice for tourism businesses: measuring carbon, reporting on community impact, cutting waste and energy costs, and preparing for certification.
+            </p>
+            <p><a href={whatsappLink('Hello Nomoa, I would like to talk about ESG for my tourism business.')}>Start an early conversation</a></p>
+          </div>
+        </div>
+      </Band>
+
+      <Band tone="ink" id="plan">
+        <div className="split">
+          <div className="prose">
+            <h2>Plan a trip</h2>
+            <p>Tell us roughly where and when. You can also write to <a href={`mailto:${nomoaEmail}`}>{nomoaEmail}</a>.</p>
+            <p>
+              Travel stories and packing tips are on the <a href="https://nomoaafrica.com/blog">Nomoa journal</a> while we move them here.
+            </p>
+          </div>
+          <MessageForm
+            subject="Trip enquiry"
+            to={nomoaEmail}
+            compose={(data) =>
+              `Name: ${data.get('name')}\nTrip: ${data.get('trip')}\nWhen: ${data.get('when') || 'Flexible'}\nGroup size: ${data.get('group')}\n\n${data.get('notes') ?? ''}`.trim()
+            }
+          >
+            <div className="form-row">
+              <label>Your name<input name="name" autoComplete="name" required /></label>
+              <label>
+                Trip
+                <select name="trip">
+                  <option>Not sure yet</option>
+                  {trips.map(([trip]) => <option key={trip}>{trip}</option>)}
+                </select>
+              </label>
+            </div>
+            <div className="form-row">
+              <label>When<input name="when" placeholder="August 2027, or flexible…" /></label>
+              <label>Group size<input name="group" type="number" min="1" inputMode="numeric" defaultValue="2" required /></label>
+            </div>
+            <label>Anything we should know?<textarea name="notes" rows={3} /></label>
+          </MessageForm>
+        </div>
+      </Band>
+    </SiteFrame>
+  );
+}

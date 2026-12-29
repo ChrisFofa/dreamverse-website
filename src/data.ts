@@ -1,41 +1,34 @@
+import type { ArtName } from './ui';
 import { withBase } from './paths';
 
 export type Venture = {
   name: string;
   path: string;
-  label: string;
   summary: string;
   status: string;
-  accent: string;
-  cover: string;
+  cover: ArtName;
 };
 
 export const ventures: Venture[] = [
   {
     name: 'Events & Conferences',
     path: withBase('/events'),
-    label: 'Conference management',
-    summary: 'Building the PCO conference management offer.',
-    status: 'PCO offer in build',
-    accent: '#5F7D95',
-    cover: withBase('/assets/pco-artwork/01-main-stage.webp'),
+    summary: 'Conference organising for associations, institutions and companies.',
+    status: 'Taking briefs for 2027',
+    cover: 'events-stage',
   },
   {
     name: 'Nomoa',
     path: withBase('/nomoa'),
-    label: 'Tourism & travel ESG',
-    summary: 'Operating work is moving under the Nomoa name. The ESG practice is next.',
-    status: 'Operating work underway',
-    accent: '#9A7B2D',
-    cover: withBase('/assets/nomoa-artwork/01-elephants-watering-hole.webp'),
+    summary: 'Safaris, river journeys and community-led travel across Africa.',
+    status: 'Trips running now',
+    cover: 'nomoa-elephants',
   },
   {
     name: 'AI Solutions',
     path: withBase('/ai'),
-    label: 'Practical AI for organisations',
-    summary: 'In development, coming soon.',
+    summary: 'AI, coding and robotics training for schools, teams and individuals.',
     status: 'Coming soon',
-    accent: '#3F7039',
-    cover: withBase('/assets/ai-artwork/02-robotics-final.jpg'),
+    cover: 'ai-classroom',
   },
 ];

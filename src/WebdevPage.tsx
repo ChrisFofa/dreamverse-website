@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import type * as React from 'react';
 import { SiteFrame } from './SiteFrame';
 import { withBase } from './paths';
+import { artUrl } from './ui';
+import './webdev.css';
 
 type DemoSlide = {
   id: string;
@@ -14,28 +16,28 @@ type DemoSlide = {
 const demoSlides: DemoSlide[] = [
   {
     id: 'plenary',
-    src: '/manus-storage/public/async-images/CQXTASlmmQzksC8VXREU4u/image-1.webp',
+    src: artUrl('events-stage'),
     tag: '01 · Keynote Hall',
     title: 'Wide atmospheric plenary',
     caption: 'Illustrative conference visual — suited to full-bleed hero framing and slow Ken Burns motion.',
   },
   {
     id: 'control',
-    src: '/manus-storage/public/async-images/CQXTASlmmQzksC8VXREU4u/image-2.webp',
+    src: artUrl('events-panel'),
     tag: '02 · Production Desk',
     title: 'Behind-the-scenes precision',
     caption: 'Illustrative production visual — ideal for split editorial storytelling and process chapters.',
   },
   {
     id: 'atrium',
-    src: '/manus-storage/public/async-images/CQXTASlmmQzksC8VXREU4u/image-3.webp',
+    src: artUrl('events-reception'),
     tag: '03 · Delegate Atrium',
     title: 'Human scale and networking',
     caption: 'Illustrative delegate visual — works well in asymmetric bento grids and hover reveals.',
   },
   {
     id: 'exhibition',
-    src: '/manus-storage/public/async-images/CQXTASlmmQzksC8VXREU4u/image-4.webp',
+    src: artUrl('events-pavilion'),
     tag: '04 · Exhibition Floor',
     title: 'Spatial showcase & booths',
     caption: 'Illustrative exhibition visual — strong candidate for peek carousels and lightbox inspection.',
@@ -45,28 +47,28 @@ const demoSlides: DemoSlide[] = [
 const parentArtSlides: DemoSlide[] = [
   {
     id: 'opt1-1',
-    src: withBase('/assets/dreamverse-opt1-1.webp'),
+    src: artUrl('dreamverse-1'),
     tag: 'Option 1 · Frame 01',
     title: 'Terracotta sun & ridge',
     caption: 'Dreamverse Option 1 parent artwork — warm editorial illustration.',
   },
   {
     id: 'opt1-2',
-    src: withBase('/assets/dreamverse-opt1-2.webp'),
+    src: artUrl('dreamverse-2'),
     tag: 'Option 1 · Frame 02',
     title: 'Acacia silhouette & hills',
     caption: 'Dreamverse Option 1 parent artwork — grounded horizon composition.',
   },
   {
     id: 'opt1-3',
-    src: withBase('/assets/dreamverse-opt1-3.webp'),
+    src: artUrl('dreamverse-3'),
     tag: 'Option 1 · Frame 03',
     title: 'High sun over misty peaks',
     caption: 'Dreamverse Option 1 parent artwork — light atmospheric framing.',
   },
   {
     id: 'opt1-4',
-    src: withBase('/assets/dreamverse-opt1-4.webp'),
+    src: artUrl('dreamverse-4'),
     tag: 'Option 1 · Frame 04',
     title: 'Layered ranges & warm sand',
     caption: 'Dreamverse Option 1 parent artwork — balanced landscape depth.',
@@ -566,7 +568,7 @@ export function WebdevPage() {
   const [globalPaused, setGlobalPaused] = useState(false);
 
   return (
-    <SiteFrame pageLabel="Webdev">
+    <SiteFrame contained>
       <section className="page-intro wd-intro">
         <div>
           <Kicker>Internal working studio · Live motion previews</Kicker>
@@ -698,8 +700,10 @@ export function WebdevPage() {
             <a className="action-link" href={withBase('/assets/Dreamverse-Brand-Kit.pdf')} download="Dreamverse-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-Brand-Kit.pdf#view=FitH')} title="Dreamverse brand kit PDF" loading="lazy" />
-        <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
+        <details className="brand-kit-preview">
+          <summary>Preview the PDF here</summary>
+          <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-Brand-Kit.pdf#view=FitH')} title="Dreamverse brand kit PDF" loading="lazy" />
+        </details>
       </section>
 
       <section className="brand-kit-section" aria-labelledby="pco-brand-kit-title">
@@ -716,8 +720,10 @@ export function WebdevPage() {
             <a className="action-link" href={withBase('/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf')} download="Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf#view=FitH')} title="Dreamverse Events and Conferences PCO brand kit PDF" loading="lazy" />
-        <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
+        <details className="brand-kit-preview">
+          <summary>Preview the PDF here</summary>
+          <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf#view=FitH')} title="Dreamverse Events and Conferences PCO brand kit PDF" loading="lazy" />
+        </details>
       </section>
 
       <section className="brand-kit-section" aria-labelledby="nomoa-brand-kit-title">
@@ -734,8 +740,10 @@ export function WebdevPage() {
             <a className="action-link" href={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf')} download="Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf#view=FitH')} title="Nomoa Africa safari and wildlife brand kit PDF" loading="lazy" />
-        <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
+        <details className="brand-kit-preview">
+          <summary>Preview the PDF here</summary>
+          <iframe className="brand-kit-viewer" src={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf#view=FitH')} title="Nomoa Africa safari and wildlife brand kit PDF" loading="lazy" />
+        </details>
       </section>
 
       <section className="brand-kit-section" aria-labelledby="ai-brand-kit-title">
@@ -752,8 +760,10 @@ export function WebdevPage() {
             <a className="action-link" href={withBase('/assets/Dreamverse-AI-Solutions-Brand-Kit.pdf')} download="Dreamverse-AI-Solutions-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-AI-Solutions-Brand-Kit.pdf#view=FitH')} title="Dreamverse AI Solutions brand kit PDF" loading="lazy" />
-        <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
+        <details className="brand-kit-preview">
+          <summary>Preview the PDF here</summary>
+          <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-AI-Solutions-Brand-Kit.pdf#view=FitH')} title="Dreamverse AI Solutions brand kit PDF" loading="lazy" />
+        </details>
       </section>
     </SiteFrame>
   );
