@@ -12,7 +12,7 @@ export type Venture = {
 
 export const ventures: Venture[] = [
   {
-    name: 'Events & Conferences',
+    name: 'PCO',
     path: withBase('/events'),
     summary: 'Conference organising for associations, institutions and companies.',
     status: 'Taking briefs for 2027',

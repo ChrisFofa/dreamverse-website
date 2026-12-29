@@ -32,13 +32,13 @@ export const pages: PageMeta[] = [
   {
     path: '/divisions',
     title: 'Our ventures | Dreamverse Group',
-    description: 'The ventures behind Dreamverse: Nomoa for travel, Events & Conferences, and AI Solutions.',
+    description: 'The ventures behind Dreamverse: Nomoa for travel, PCO for conferences, and AI Solutions.',
     image: 'home',
     imageAlt: cityAlt,
   },
   {
     path: '/events',
-    title: 'Conference management in Zimbabwe | Dreamverse Events',
+    title: 'PCO | Conference management in Zimbabwe',
     description:
       'Professional conference organising from Harare: programme, registration, venues, sponsors and production for associations and institutions.',
     image: 'events',

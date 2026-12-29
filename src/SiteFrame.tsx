@@ -11,7 +11,7 @@ type Props = {
 
 const menu = [
   { path: '/divisions', label: 'Ventures' },
-  { path: '/events', label: 'Events & Conferences' },
+  { path: '/events', label: 'PCO' },
   { path: '/nomoa', label: 'Nomoa' },
   { path: '/ai', label: 'AI Solutions' },
   { path: '/contact', label: 'Contact' },
