@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type * as React from 'react';
 import { SiteFrame } from './SiteFrame';
+import { withBase } from './paths';
 
 const capabilities = [
   {
@@ -146,7 +147,7 @@ export function PcoPage() {
           </div>
           <figure className="pco-hero-media">
             <img
-              src="/assets/pco-artwork/01-main-stage.webp"
+              src={withBase('/assets/pco-artwork/01-main-stage.webp')}
               alt="Proposed Dreamverse PCO artwork: a keynote plenary with a light-blue disc as screen and rising sun over a modern conference stage"
               loading="lazy"
             />
@@ -163,7 +164,7 @@ export function PcoPage() {
             <article className="pco-route-card pco-route-organiser">
               <div className="pco-route-image">
                 <img
-                  src="/assets/pco-artwork/05-welcome-registration.webp"
+                  src={withBase('/assets/pco-artwork/05-welcome-registration.webp')}
                   alt="Proposed Dreamverse PCO artwork: a calm welcome and registration desk with delegates collecting badges"
                   loading="lazy"
                 />
@@ -181,7 +182,7 @@ export function PcoPage() {
             <article className="pco-route-card pco-route-delegate">
               <div className="pco-route-image">
                 <img
-                  src="/assets/pco-artwork/02-networking-reception.webp"
+                  src={withBase('/assets/pco-artwork/02-networking-reception.webp')}
                   alt="Proposed Dreamverse PCO artwork: an evening networking reception with delegates talking beneath the light-blue disc"
                   loading="lazy"
                 />
@@ -299,7 +300,7 @@ export function PcoPage() {
             </div>
             <figure className="pco-showcase-media">
               <img
-                src="/assets/pco-artwork/04-event-pavilion.webp"
+                src={withBase('/assets/pco-artwork/04-event-pavilion.webp')}
                 alt="Proposed Dreamverse PCO artwork: an event pavilion and exhibition floor beneath the venture's light-blue disc"
                 loading="lazy"
               />

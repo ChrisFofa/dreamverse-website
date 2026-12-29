@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import type * as React from 'react';
 import { ventures } from './data';
 import { SiteFrame } from './SiteFrame';
+import { currentRoute, withBase } from './paths';
 import { PcoPage } from './PcoPage';
 import { WebdevPage } from './WebdevPage';
 import { AiPage } from './AiPage';
@@ -68,10 +69,10 @@ function Home() {
         <Kicker>Zimbabwe-based · International ambitions</Kicker>
         <h1>Possibilities, <em>connected.</em></h1>
         <p className="hero-lede">Dreamverse is a holding company in Harare, Zimbabwe. We build and back specialist teams, starting with tourism (safaris are already operating), events, and AI. Tell us what you need; we match you to the right team.</p>
-        <a className="action-link" href="/contact">Start a conversation <span aria-hidden="true">↗</span></a>
+        <a className="action-link" href={withBase('/contact')}>Start a conversation <span aria-hidden="true">↗</span></a>
       </div>
       <ParentArtwork
-        src="/assets/dreamverse-opt1-1.webp"
+        src={withBase('/assets/dreamverse-opt1-1.webp')}
         alt="Dreamverse Option 1 landscape artwork with a terracotta sun over misty mountains and an acacia tree"
         className="hero-artwork"
       />
@@ -117,7 +118,7 @@ function Home() {
       <div className="section-content model-with-art">
         <p className="large-copy">AI handles volume work such as research, drafting, and scheduling. People make the judgement calls.</p>
         <ParentArtwork
-          src="/assets/dreamverse-opt1-2.webp"
+          src={withBase('/assets/dreamverse-opt1-2.webp')}
           alt="Dreamverse Option 1 landscape artwork showing an acacia tree on a dark rocky ridge with a warm sun over distant hills"
           className="model-artwork"
         />
@@ -126,7 +127,7 @@ function Home() {
 
     <section className="closing-band">
       <div><Kicker>Harare, Zimbabwe</Kicker><h2>One conversation<br />starts the work.</h2></div>
-      <a className="action-link light" href="/contact">Contact Dreamverse <span aria-hidden="true">↗</span></a>
+      <a className="action-link light" href={withBase('/contact')}>Contact Dreamverse <span aria-hidden="true">↗</span></a>
     </section>
   </SiteFrame>;
 }
@@ -140,7 +141,7 @@ function Divisions() {
         <p>A growing set of ventures, each with its own focus and identity, connected through Dreamverse.</p>
       </div>
       <ParentArtwork
-        src="/assets/dreamverse-opt1-4.webp"
+        src={withBase('/assets/dreamverse-opt1-4.webp')}
         alt="Dreamverse Option 1 landscape artwork showing mountain peaks behind a terracotta sun and an acacia tree on warm sand"
         className="intro-artwork"
       />
@@ -198,7 +199,7 @@ function NomoaPage() {
       <div className="media-grid">
         <figure className="art-slot wide">
           <img
-            src="/assets/nomoa-artwork/01-elephants-watering-hole.webp"
+            src={withBase('/assets/nomoa-artwork/01-elephants-watering-hole.webp')}
             alt="Proposed Nomoa artwork: an elephant herd at a watering hole at dawn beneath the venture's golden sun"
             loading="lazy"
           />
@@ -206,7 +207,7 @@ function NomoaPage() {
         </figure>
         <figure className="art-slot square">
           <img
-            src="/assets/nomoa-artwork/02-safari-drive-giraffes.webp"
+            src={withBase('/assets/nomoa-artwork/02-safari-drive-giraffes.webp')}
             alt="Proposed Nomoa artwork: guests small in the frame watching giraffes in the mist on a game drive"
             loading="lazy"
           />
@@ -240,7 +241,7 @@ function Contact() {
         <p>Possibilities, connected. Based in Harare, Zimbabwe. Working across SADC.</p>
       </div>
       <ParentArtwork
-        src="/assets/dreamverse-opt1-3.webp"
+        src={withBase('/assets/dreamverse-opt1-3.webp')}
         alt="Dreamverse Option 1 landscape artwork showing a high terracotta sun over distant misty hills and an acacia tree"
         className="intro-artwork"
       />
@@ -261,9 +262,9 @@ function Redirect({ to }: { to: string }) {
 }
 
 export default function App() {
-  const path = window.location.pathname.replace(/\/+$/, '') || '/';
-  if (path === '/pco') return <Redirect to="/events" />;
-  if (path === '/namoaaafrica' || path === '/namoa') return <Redirect to="/nomoa" />;
+  const path = currentRoute();
+  if (path === '/pco') return <Redirect to={withBase('/events')} />;
+  if (path === '/namoaaafrica' || path === '/namoa') return <Redirect to={withBase('/nomoa')} />;
   if (path === '/' ) return <Home />;
   if (path === '/divisions') return <Divisions />;
   if (path === '/nomoa') return <VenturePage kind="nomoa" />;
@@ -272,5 +273,5 @@ export default function App() {
   if (path === '/contact') return <Contact />;
   if (path === '/brand') return <Brand />;
   if (path === '/webdev') return <WebdevPage />;
-  return <SiteFrame pageLabel="Not found"><PageIntro eyebrow="404" title="Page not found" text="That page is not part of this first website draft." /><a className="action-link" href="/">Return home</a></SiteFrame>;
+  return <SiteFrame pageLabel="Not found"><PageIntro eyebrow="404" title="Page not found" text="That page is not part of this first website draft." /><a className="action-link" href={withBase('/')}>Return home</a></SiteFrame>;
 }

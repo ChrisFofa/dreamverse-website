@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { withBase } from './paths';
 
 type Props = {
   children: ReactNode;
@@ -19,16 +20,16 @@ export function SiteFrame({ children, pageLabel, theme = 'parent' }: Props) {
   return (
     <div className={`site-shell ${surfaceClass}`}>
       <header className="topbar">
-        <a className="brand" href="/" aria-label="Dreamverse Group home">
-          <img className="brand-emblem" src="/assets/dreamverse-hoopoe-emblem.png" alt="" />
+        <a className="brand" href={withBase('/')} aria-label="Dreamverse Group home">
+          <img className="brand-emblem" src={withBase('/assets/dreamverse-hoopoe-emblem.png')} alt="" />
           <span className="brand-name">Dreamverse <small>Group</small></span>
         </a>
         <nav className="nav" aria-label="Main navigation">
-          <a href="/divisions">Ventures</a>
-          <a href="/events">Events &amp; Conferences</a>
-          <a href="/nomoa">Nomoa</a>
-          <a href="/ai">AI Solutions</a>
-          <a href="/webdev">Webdev</a>
+          <a href={withBase('/divisions')}>Ventures</a>
+          <a href={withBase('/events')}>Events &amp; Conferences</a>
+          <a href={withBase('/nomoa')}>Nomoa</a>
+          <a href={withBase('/ai')}>AI Solutions</a>
+          <a href={withBase('/webdev')}>Webdev</a>
         </nav>
       </header>
       {pageLabel && <div className="page-ribbon"><span>Dreamverse Group</span><span>{pageLabel}</span></div>}

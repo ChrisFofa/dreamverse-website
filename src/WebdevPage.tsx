@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type * as React from 'react';
 import { SiteFrame } from './SiteFrame';
+import { withBase } from './paths';
 
 type DemoSlide = {
   id: string;
@@ -44,28 +45,28 @@ const demoSlides: DemoSlide[] = [
 const parentArtSlides: DemoSlide[] = [
   {
     id: 'opt1-1',
-    src: '/assets/dreamverse-opt1-1.webp',
+    src: withBase('/assets/dreamverse-opt1-1.webp'),
     tag: 'Option 1 · Frame 01',
     title: 'Terracotta sun & ridge',
     caption: 'Dreamverse Option 1 parent artwork — warm editorial illustration.',
   },
   {
     id: 'opt1-2',
-    src: '/assets/dreamverse-opt1-2.webp',
+    src: withBase('/assets/dreamverse-opt1-2.webp'),
     tag: 'Option 1 · Frame 02',
     title: 'Acacia silhouette & hills',
     caption: 'Dreamverse Option 1 parent artwork — grounded horizon composition.',
   },
   {
     id: 'opt1-3',
-    src: '/assets/dreamverse-opt1-3.webp',
+    src: withBase('/assets/dreamverse-opt1-3.webp'),
     tag: 'Option 1 · Frame 03',
     title: 'High sun over misty peaks',
     caption: 'Dreamverse Option 1 parent artwork — light atmospheric framing.',
   },
   {
     id: 'opt1-4',
-    src: '/assets/dreamverse-opt1-4.webp',
+    src: withBase('/assets/dreamverse-opt1-4.webp'),
     tag: 'Option 1 · Frame 04',
     title: 'Layered ranges & warm sand',
     caption: 'Dreamverse Option 1 parent artwork — balanced landscape depth.',
@@ -693,11 +694,11 @@ export function WebdevPage() {
             </p>
           </div>
           <div className="brand-kit-actions">
-            <a className="action-link" href="/assets/Dreamverse-Brand-Kit.pdf" target="_blank" rel="noreferrer">Open PDF</a>
-            <a className="action-link" href="/assets/Dreamverse-Brand-Kit.pdf" download="Dreamverse-Brand-Kit.pdf">Download PDF</a>
+            <a className="action-link" href={withBase('/assets/Dreamverse-Brand-Kit.pdf')} target="_blank" rel="noreferrer">Open PDF</a>
+            <a className="action-link" href={withBase('/assets/Dreamverse-Brand-Kit.pdf')} download="Dreamverse-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src="/assets/Dreamverse-Brand-Kit.pdf#view=FitH" title="Dreamverse brand kit PDF" loading="lazy" />
+        <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-Brand-Kit.pdf#view=FitH')} title="Dreamverse brand kit PDF" loading="lazy" />
         <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
       </section>
 
@@ -711,11 +712,11 @@ export function WebdevPage() {
             </p>
           </div>
           <div className="brand-kit-actions">
-            <a className="action-link" href="/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf" target="_blank" rel="noreferrer">Open PDF</a>
-            <a className="action-link" href="/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf" download="Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf">Download PDF</a>
+            <a className="action-link" href={withBase('/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf')} target="_blank" rel="noreferrer">Open PDF</a>
+            <a className="action-link" href={withBase('/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf')} download="Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src="/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf#view=FitH" title="Dreamverse Events and Conferences PCO brand kit PDF" loading="lazy" />
+        <iframe className="brand-kit-viewer" src={withBase('/assets/Dreamverse-Events-Conferences-PCO-Brand-Kit.pdf#view=FitH')} title="Dreamverse Events and Conferences PCO brand kit PDF" loading="lazy" />
         <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
       </section>
 
@@ -729,11 +730,11 @@ export function WebdevPage() {
             </p>
           </div>
           <div className="brand-kit-actions">
-            <a className="action-link" href="/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf" target="_blank" rel="noreferrer">Open PDF</a>
-            <a className="action-link" href="/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf" download="Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf">Download PDF</a>
+            <a className="action-link" href={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf')} target="_blank" rel="noreferrer">Open PDF</a>
+            <a className="action-link" href={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf')} download="Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf">Download PDF</a>
           </div>
         </div>
-        <iframe className="brand-kit-viewer" src="/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf#view=FitH" title="Nomoa Africa safari and wildlife brand kit PDF" loading="lazy" />
+        <iframe className="brand-kit-viewer" src={withBase('/assets/Nomoa-Africa-Safari-Wildlife-Brand-Kit.pdf#view=FitH')} title="Nomoa Africa safari and wildlife brand kit PDF" loading="lazy" />
         <p className="brand-kit-fallback">If the embedded viewer is unavailable, use Open PDF or Download PDF above.</p>
       </section>
     </SiteFrame>
