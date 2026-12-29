@@ -18,6 +18,8 @@ Stock photos from Unsplash (free commercial use, no credit needed: https://unspl
 | learner-window | photo-1573162915955-6a8ba9d2fe20 | Not used now |
 | team-table | photo-1573164574397-dd250bc8a598 | Not used now |
 | stage-speaker | photo-1770392735602-e22dff1b0fb8 | Not used now |
+| ai-meeting | photo-1758519289074-9de36003622b | AI Solutions |
+| ai-robot | photo-1737644467636-6b0053476bb2 | Home, ventures, AI link preview |
 | podium-speaker | photo-1586812376597-d9dfcd4a3848 (bottom cropped to remove a university seal) | Events, home, ventures |
 | partners | photo-1739289671650-a5f3e0069d29 | Home |
 | office-talk | photo-1624555130858-7ea5b8192c49 | Ventures |

@@ -38,8 +38,8 @@ export function AiPage() {
     <SiteFrame theme="ai">
       <Hero logo={withBase('/marks/ai-draft.svg')}
         title="AI Solutions"
-        art="ai-workshop"
-        alt="Illustration of a presenter explaining AI on a large screen to a team with laptops around a boardroom table"
+        art="photo-ai-meeting"
+        alt="A man in a shirt and tie explaining printed charts to a colleague in a suit, with a laptop on the table"
       >
         <p>
           AI, coding and robotics training for schools, teams and individuals in Zimbabwe. No age is too old to start.

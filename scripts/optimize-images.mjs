@@ -43,6 +43,8 @@ const images = {
   'photo-reception': { src: 'site-photos/reception.jpg', hero: true },
   'photo-keynote': { src: 'site-photos/keynote.jpg', hero: true },
   'photo-office-talk': { src: 'site-photos/office-talk.jpg', hero: true },
+  'photo-ai-meeting': { src: 'site-photos/ai-meeting.jpg', hero: true },
+  'photo-ai-robot': { src: 'site-photos/ai-robot.jpg' },
   'photo-podium-speaker': { src: 'site-photos/podium-speaker.jpg', hero: true },
   'photo-partners': { src: 'site-photos/partners.jpg' },
   'photo-team-pair': { src: 'site-photos/team-pair.jpg' },
@@ -56,7 +58,6 @@ const images = {
 
   // AI Solutions artwork, shown until hover.
   'ai-robotics': { src: 'ai/02-robotics-final.jpg' },
-  'ai-workshop': { src: 'ai/03-corporate-workshop.jpg' },
   'ai-presenter': { src: 'ai/03b-workshop-presenter.jpg' },
   'ai-learner': { src: 'ai/04-evening-learner.jpg' },
   'ai-bench': { src: 'ai/05-makers-bench.jpg' },
@@ -67,7 +68,7 @@ const previews = {
   home: 'photo-city-dusk',
   events: 'photo-podium-speaker',
   nomoa: 'photo-desert-suite',
-  ai: 'ai-workshop',
+  ai: 'photo-ai-robot',
 };
 
 async function open({ src }) {

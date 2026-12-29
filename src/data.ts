@@ -32,7 +32,7 @@ export const ventures: Venture[] = [
     path: withBase('/ai'),
     summary: 'AI, coding and robotics training for schools, teams and individuals.',
     status: 'Coming soon',
-    cover: 'ai-workshop',
+    cover: 'photo-ai-robot',
     // Stand-in until the AI Solutions emblem is chosen.
     logo: withBase('/marks/ai-draft.svg'),
   },
