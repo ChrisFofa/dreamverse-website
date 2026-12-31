@@ -14,15 +14,15 @@ export const ventures: Venture[] = [
   {
     name: 'PCO',
     path: withBase('/events'),
-    summary: 'Conference organising for associations, institutions and companies.',
-    status: 'Taking briefs for 2027',
+    summary: 'Meetings, incentives, conferences and events, planned and run from start to finish.',
+    status: 'Now taking briefs for 2027 to 2030',
     cover: 'photo-podium-speaker',
     logo: withBase('/marks/pco.webp'),
   },
   {
     name: 'Nomoa',
     path: withBase('/nomoa'),
-    summary: 'Safaris, river journeys and community-led travel across Africa.',
+    summary: 'ESG travel in Southern Africa and beyond: safaris and community-led journeys that respect people and places.',
     status: 'Trips running now',
     cover: 'photo-desert-suite',
     logo: withBase('/marks/nomoa.webp'),
@@ -30,8 +30,8 @@ export const ventures: Venture[] = [
   {
     name: 'AI Solutions',
     path: withBase('/ai'),
-    summary: 'AI, coding and robotics training for schools, teams and individuals.',
-    status: 'Coming soon',
+    summary: 'Practical AI, coding and robotics training for schools, teams and individuals.',
+    status: 'Launching soon',
     cover: 'photo-ai-robot',
     // Stand-in until the AI Solutions emblem is chosen.
     logo: withBase('/marks/ai-draft.svg'),

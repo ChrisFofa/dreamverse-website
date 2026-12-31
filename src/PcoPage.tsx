@@ -5,6 +5,13 @@ import { withBase } from './paths';
 import { SiteFrame } from './SiteFrame';
 import { Art, Band, Hero } from './ui';
 
+const mice = [
+  ['M', 'Meetings', 'Board meetings, workshops and company gatherings, with the venue, equipment and catering arranged for you.'],
+  ['I', 'Incentives', 'Reward trips that thank your best people and give the whole team something to aim for.'],
+  ['C', 'Conferences', 'From programme and speakers to registration, delegate care and production.'],
+  ['E', 'Events and exhibitions', 'Launches, galas and trade shows, with stands, sponsors and suppliers managed in one plan.'],
+];
+
 const capabilities = [
   ['Strategy and project management', 'Timelines, committees, budgets, risk planning and suppliers, from first brief to final report.'],
   ['Programme, speakers and abstracts', 'Calls for papers, scientific committee support, keynote liaison and session scheduling.'],
@@ -65,13 +72,40 @@ export function PcoPage() {
         alt="A man in a dark suit and tie standing at a podium"
       >
         <p>
-          Professional conference organising for associations, institutions and companies. Careful planning beforehand, calm on the day.
+          Your professional conference organiser for meetings, incentives, conferences and events (MICE). Careful planning behind the scenes, calm on the day.
         </p>
         <div className="actions">
-          <a className="button" href="#brief">Send us a brief</a>
+          <a className="button" href="#brief">Send us your brief</a>
           <a className="text-link" href="#scope">What we handle</a>
         </div>
       </Hero>
+
+      <Band>
+        <h2>What is MICE?</h2>
+        <div className="mice">
+          {mice.map(([letter, name, text]) => (
+            <div key={name}>
+              <span className="mice-letter" aria-hidden="true">{letter}</span>
+              <h3>{name}</h3>
+              <p>{text}</p>
+            </div>
+          ))}
+        </div>
+      </Band>
+
+      <Band tone="accent">
+        <div className="split experience">
+          <p className="big-number">30+ years</p>
+          <div className="prose lead">
+            <h2>Experience you can lean on</h2>
+            <p>
+              Our team brings over 30 years’ experience in tourism and hospitality management across Zimbabwe and the United Kingdom. We work with associations, institutions and companies, and look after every part of the event, including flights and ground transport.
+            </p>
+            <p>Planning an event between 2027 and 2030? Send us your brief and we will help you take the first step.</p>
+            <p><a className="button" href="#brief">Send us your brief</a></p>
+          </div>
+        </div>
+      </Band>
 
       <Band id="scope">
         <div className="split">
@@ -89,7 +123,7 @@ export function PcoPage() {
         </div>
       </Band>
 
-      <Band tone="accent">
+      <Band tone="sand">
         <h2>When to start planning</h2>
         <table className="table">
           <thead>

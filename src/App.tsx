@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useState } from 'react';
+import { Suspense, lazy, useEffect } from 'react';
 import { ventures } from './data';
 import { groupEmail, phones, whatsappLink } from './contact';
 import { currentRoute, withBase } from './paths';
@@ -16,24 +16,15 @@ import { PrivacyPage } from './PrivacyPage';
 // The design studio is heavy and internal, so visitors never download it.
 const WebdevPage = lazy(() => import('./WebdevPage').then((module) => ({ default: module.WebdevPage })));
 
-function VenturePanels() {
-  const [active, setActive] = useState(0);
+function VentureCards() {
   return (
-    <div className="panels">
-      {ventures.map((venture, i) => (
-        <a
-          key={venture.path}
-          href={venture.path}
-          className={`panel ${i === active ? 'is-open' : ''}`}
-          onMouseEnter={() => setActive(i)}
-          onFocus={() => setActive(i)}
-        >
-          <Art name={venture.cover} alt="" sizes="(max-width: 780px) 100vw, 700px" />
-          <span className="panel-text">
-            <strong>{venture.name}</strong>
-            <span className="panel-more">{venture.summary}</span>
-            <span className="panel-more panel-status">{venture.status}</span>
-          </span>
+    <div className="venture-cards">
+      {ventures.map((venture) => (
+        <a key={venture.path} href={venture.path}>
+          <Art name={venture.cover} alt="" sizes="(max-width: 780px) 100vw, 390px" />
+          <h3><img src={venture.logo} alt="" width="52" height="52" />{venture.name}</h3>
+          <p>{venture.summary}</p>
+          <p className="status">{venture.status}</p>
         </a>
       ))}
     </div>
@@ -49,42 +40,34 @@ function Home() {
         alt="City office towers lit up at dusk, with light trails from passing cars"
       >
         <p>
-          Dreamverse is a holding company in Harare, Zimbabwe. We build specialist teams in travel, events and AI. Tell us what you need and we will put you in front of the right one.
+          Dreamverse is a Harare-based holding company, registered in Zimbabwe. We build specialist teams in business events, ESG travel and AI training. Tell us your goals and we will connect you with the right people to reach them.
         </p>
         <div className="actions">
           <a className="button" href={withBase('/contact')}>Start a conversation</a>
-          <a className="text-link" href="#ventures">See the ventures</a>
+          <a className="text-link" href="#ventures">See our ventures</a>
         </div>
       </Hero>
 
       <Band id="ventures">
-        <h2>Three ventures so far</h2>
-        <VenturePanels />
+        <div className="intro">
+          <h2>Our ventures</h2>
+          <p>Each venture has its own team, focus and identity. Dreamverse is what connects them.</p>
+        </div>
+        <VentureCards />
       </Band>
 
       <Band tone="sand">
-        <div className="split">
-          <h2>One group, one person to talk to</h2>
+        <div className="split experience">
+          <p className="big-number">30+ years</p>
           <div className="prose lead">
+            <h2>Experience you can lean on</h2>
             <p>
-              A conference often needs travel. A school trip can need a robotics workshop. You bring us the whole job, we match it to the right team, and you keep the same point of contact until it is done.
+              Our events team brings over 30 years’ experience in tourism and hospitality management across Zimbabwe and the United Kingdom.
             </p>
+            <p>A conference often needs travel. A school trip can need a robotics workshop. Bring us the whole job and keep one point of contact until it is done.</p>
+            <p><a href={withBase('/events')}>See how we run events</a></p>
           </div>
         </div>
-        <dl className="facts">
-          <div>
-            <dt>Travel</dt>
-            <dd>Safaris are running today as Inside Africa Safaris and are moving under the Nomoa name.</dd>
-          </div>
-          <div>
-            <dt>Events</dt>
-            <dd>We are building our conference organising team and taking briefs for 2027.</dd>
-          </div>
-          <div>
-            <dt>AI training</dt>
-            <dd>In development for schools, teams and individual learners.</dd>
-          </div>
-        </dl>
       </Band>
 
       <Band>

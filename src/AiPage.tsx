@@ -42,8 +42,9 @@ export function AiPage() {
         alt="A man in a shirt and tie explaining printed charts to a colleague in a suit, with a laptop on the table"
       >
         <p>
-          AI, coding and robotics training for schools, teams and individuals in Zimbabwe. No age is too old to start.
+          Practical AI, coding and robotics training for schools, teams and individuals. As the innovation arm of Dreamverse, we help people build skills they can use now and in the years ahead.
         </p>
+        <p className="status">Launching soon</p>
         <div className="actions">
           <a className="button" href={whatsappLink('Hello Dreamverse, I am interested in AI training for ')}>Register your interest</a>
         </div>

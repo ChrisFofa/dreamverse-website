@@ -56,8 +56,21 @@ const elsewhere: { name: string; art: ArtName; alt: string; places: string }[] =
   },
 ];
 
+const principles = [
+  ['Environment', 'We look for trips and partners that take care of wildlife and landscapes.'],
+  ['Community', 'We work with local guides and community-run lodges where we can.'],
+  ['Good governance', 'Ask us who we work with on any trip, and what your price covers.'],
+];
+
+const sections = [
+  ['#destinations', 'Destinations'],
+  ['#accommodation', 'Accommodation'],
+  ['#activities', 'Ground activities'],
+  ['#communities', 'Communities'],
+];
+
 const activityPhotos: { art: ArtName; alt: string }[] = [
-  { art: 'photo-desert-suite', alt: 'A luxury lodge suite with a curved timber deck at sunset' },
+  { art: 'photo-game-drive', alt: 'An open safari vehicle carrying travellers across a desert plain' },
   { art: 'photo-balloons', alt: 'Three hot air balloons drifting over a river at sunrise' },
   { art: 'photo-canoe', alt: 'Two people paddling a canoe at dusk' },
 ];
@@ -91,7 +104,7 @@ export function NomoaPage() {
         alt="Giraffes crossing a green plain in Botswana under tall evening clouds"
       >
         <p>
-          Travel across Africa that is good for the people who live there and the places you came to see. Planned from Harare.
+          ESG travel in Southern Africa and beyond. Safaris and community-led journeys that are good for the people who live there and the places you came to see.
         </p>
         <div className="actions">
           <a className="button" href="#plan">Plan a trip</a>
@@ -100,21 +113,19 @@ export function NomoaPage() {
       </Hero>
 
       <Band>
-        <div className="split">
-          <h2>Why we travel this way</h2>
-          <div className="prose lead">
-            <p>
-              Tourism often passes straight through the communities and landscapes that make a place worth visiting. We try to do the opposite: local guides, community-run lodges where we can, and small groups that leave little behind.
-            </p>
-            <p>
-              Our trips currently run as Inside Africa Safaris and are moving under the Nomoa name.
-            </p>
-          </div>
-        </div>
+        <nav className="jump" aria-label="On this page">
+          {sections.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
+        </nav>
+        <h2>How we travel</h2>
+        <dl className="facts">
+          {principles.map(([title, text]) => (
+            <div key={title}><dt>{title}</dt><dd>{text}</dd></div>
+          ))}
+        </dl>
       </Band>
 
-      <Band tone="sand">
-        <h2>Where we go</h2>
+      <Band tone="sand" id="destinations">
+        <h2>Destinations</h2>
         <div className="places">
           {featured.map((place) => (
             <article key={place.name}>
@@ -158,9 +169,24 @@ export function NomoaPage() {
         </div>
       </Band>
 
-      <Band tone="accent">
+      <Band tone="sand" id="accommodation">
+        <div className="split split-art">
+          <Art
+            name="photo-desert-suite"
+            alt="A luxury lodge suite with a curved timber deck at sunset"
+            sizes="(max-width: 780px) 100vw, 560px"
+          />
+          <div className="prose lead">
+            <h2>Accommodation</h2>
+            <p>Lodges, camps and community stays chosen to suit your trip.</p>
+            <p><a href="#plan">Tell us how you like to stay</a></p>
+          </div>
+        </div>
+      </Band>
+
+      <Band tone="accent" id="activities">
         <div className="split">
-          <h2>Things to do along the way</h2>
+          <h2>Ground activities</h2>
           <dl className="rows">
             {experiences.map(([title, text]) => (
               <div key={title}><dt>{title}</dt><dd>{text}</dd></div>
@@ -174,7 +200,22 @@ export function NomoaPage() {
         </div>
       </Band>
 
-      <Band>
+      <Band id="communities">
+        <div className="split">
+          <h2>Communities</h2>
+          <div className="prose lead">
+            <p>
+              Tourism often passes straight through the communities and landscapes that make a place worth visiting. We try to do the opposite: local guides, community-run lodges where we can, and small groups that leave little behind.
+            </p>
+            <p>Our travel team is trained and experienced in looking after both local and international travellers.</p>
+            <p>
+              Our trips currently run as Inside Africa Safaris and are moving under the Nomoa name.
+            </p>
+          </div>
+        </div>
+      </Band>
+
+      <Band tone="sand">
         <div className="split split-art">
           <Art
             name="photo-river-lodge"
