@@ -113,7 +113,7 @@ h2 + .table { margin-top: 32px; }
 .phases span { color: var(--body); }
 
 /* ── Ventures ───────────────────────────────────────────── */
-.panels { display: flex; gap: 10px; height: 480px; margin-top: 36px; }
+.panels { display: flex; gap: 10px; height: 520px; margin-top: 36px; }
 .panel { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; background: var(--ink); color: #fff; text-decoration: none; transition: flex-grow .5s cubic-bezier(.22, 1, .36, 1); }
 .panel.is-open { flex-grow: 2.6; }
 .panel img { width: 100%; height: 100%; object-fit: cover; }
@@ -127,8 +127,11 @@ h2 + .table { margin-top: 32px; }
 .panel picture { position: absolute; inset: 0; }
 .panel::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgb(20 19 21 / .9) 86%); }
 .panel-text { position: absolute; inset: auto 22px 20px; z-index: 1; }
-.panel-text strong { display: block; font: 400 clamp(23px, 2.3vw, 32px)/1.15 var(--display); }
-.panel-more { display: block; max-width: 34ch; margin-top: 8px; line-height: 1.45; }
+.panel-text strong { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; font: 400 clamp(23px, 2.3vw, 32px)/1.15 var(--display); }
+.panel-logo { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 3px; background: var(--paper); }
+.panel .panel-logo img { width: 40px; height: 40px; object-fit: contain; object-position: 50% 50%; }
+.panel-link { font-weight: 600; text-decoration: underline; text-underline-offset: .22em; }
+.panel-more { display: block; max-width: 40ch; margin-top: 8px; line-height: 1.45; }
 .panel-status { font-weight: 650; }
 .panel:not(.is-open) .panel-more { display: none; }
 .venture-list { margin-bottom: 28px; }
@@ -239,18 +242,10 @@ h2 + .table { margin-top: 32px; }
 .footer-label { color: #BDB4A6; }
 .footer-note { grid-column: 1 / -1; color: #BDB4A6; font-size: 15px; }
 
-/* ── Venture cards and MICE ────────────────────────────────── */
+/* ── MICE and experience ────────────────────────────────── */
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 12px var(--gap); }
 .intro p { color: var(--body); }
-.venture-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px clamp(20px, 2.6vw, 32px); margin-top: 36px; }
-.venture-cards a { text-decoration: none; }
-.venture-cards > a > picture img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.venture-cards img[src*='ai-robot'] { object-position: 62% 40%; }
-.venture-cards h3 { display: flex; align-items: center; gap: 12px; margin-top: 18px; font: 400 clamp(26px, 2.6vw, 34px)/1.15 var(--display); }
-.venture-cards h3 img { width: 52px; height: 52px; object-fit: contain; }
-.venture-cards a:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; }
-.venture-cards p { margin-top: 10px; color: var(--body); }
-.venture-cards .status, .hero-side .status { font-weight: 650; color: var(--accent-text); }
+.hero-side .status { font-weight: 650; color: var(--accent-text); }
 .hero-side .status { margin-top: 12px; }
 .experience { align-items: center; }
 .big-number { font: 400 clamp(60px, 9vw, 124px)/.95 var(--display); letter-spacing: -.02em; }
@@ -281,12 +276,13 @@ h2 + .table { margin-top: 32px; }
   .panels { flex-direction: column; height: auto; }
   .panel { flex: none; }
   .panel picture, .panel-text { position: static; display: block; }
-  .panel img { height: 190px; object-position: 50% 60%; }
+  .panel > picture img { height: 210px; object-position: 50% 60%; }
   .panel::after { content: none; }
   .panel-text { padding: 16px 18px 20px; }
+  .panel-text strong { flex-direction: row; align-items: center; }
   .panel:not(.is-open) .panel-more { display: block; }
   .venture-list a { grid-template-columns: 1fr; }
-  .audiences, .venture-cards, .intro { grid-template-columns: 1fr; }
+  .audiences, .intro { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .form-row, .checks, .mice, .places-more, .photo-strip, .products, .photo-pair { grid-template-columns: 1fr; }

@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect } from 'react';
+import { Suspense, lazy, useEffect, useState } from 'react';
 import { ventures } from './data';
 import { groupEmail, phones, whatsappLink } from './contact';
 import { currentRoute, withBase } from './paths';
@@ -16,15 +16,26 @@ import { PrivacyPage } from './PrivacyPage';
 // The design studio is heavy and internal, so visitors never download it.
 const WebdevPage = lazy(() => import('./WebdevPage').then((module) => ({ default: module.WebdevPage })));
 
-function VentureCards() {
+/** Accordion: the panel you point at or tab to opens up. On a phone all three are open. */
+function VenturePanels() {
+  const [active, setActive] = useState(0);
   return (
-    <div className="venture-cards">
-      {ventures.map((venture) => (
-        <a key={venture.path} href={venture.path}>
-          <Art name={venture.cover} alt="" sizes="(max-width: 780px) 100vw, 390px" />
-          <h3><img src={venture.logo} alt="" width="52" height="52" />{venture.name}</h3>
-          <p>{venture.summary}</p>
-          <p className="status">{venture.status}</p>
+    <div className="panels">
+      {ventures.map((venture, i) => (
+        <a
+          key={venture.path}
+          href={venture.path}
+          className={`panel ${i === active ? 'is-open' : ''}`}
+          onMouseEnter={() => setActive(i)}
+          onFocus={() => setActive(i)}
+        >
+          <Art name={venture.cover} alt="" sizes="(max-width: 780px) 100vw, 700px" />
+          <span className="panel-text">
+            <strong><span className="panel-logo"><img src={venture.logo} alt="" width="44" height="44" /></span>{venture.name}</strong>
+            <span className="panel-more">{venture.summary}</span>
+            <span className="panel-more panel-status">{venture.status}</span>
+            <span className="panel-more panel-link">Visit {venture.name}</span>
+          </span>
         </a>
       ))}
     </div>
@@ -53,7 +64,7 @@ function Home() {
           <h2>Our ventures</h2>
           <p>Each venture has its own team, focus and identity. Dreamverse is what connects them.</p>
         </div>
-        <VentureCards />
+        <VenturePanels />
       </Band>
 
       <Band tone="sand">
