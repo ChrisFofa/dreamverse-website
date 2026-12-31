@@ -31,7 +31,7 @@ function VenturePanels() {
         >
           <Art name={venture.cover} alt="" sizes="(max-width: 780px) 100vw, 700px" />
           <span className="panel-text">
-            <strong><span className="panel-logo"><img src={venture.logo} alt="" width="44" height="44" /></span>{venture.name}</strong>
+            <strong>{venture.name}</strong>
             <span className="panel-more">{venture.summary}</span>
             <span className="panel-more panel-status">{venture.status}</span>
             <span className="panel-more panel-link">Visit {venture.name}</span>
